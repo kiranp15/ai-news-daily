@@ -1,9 +1,160 @@
 [
   {
-    "key": "2026-12-10",
-    "label": "Today (Dec 10)",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "key": "2026-12-11",
+    "label": "Today (Dec 11)",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1053977",
+        "title": "Google’s new Gemini transcription models are built right into the app",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new Transcribe models: Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics. Gemini Transcribe 1: Built for batc...",
+        "publishedAt": "2026-12-11T01:16:23+05:30",
+        "points": null,
+        "relevanceScore": 99
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1054113",
+        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple als...",
+        "publishedAt": "2026-12-11T03:29:56+05:30",
+        "points": null,
+        "relevanceScore": 88
+      },
+      {
+        "id": "huggingface-blog-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "title": "The Open Data Behind Nemotron Models",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "sourceName": "Hugging Face",
+        "sourceID": "huggingface-blog",
+        "category": "Open Source",
+        "summary": "Open exact source link to read the full update.",
+        "publishedAt": "2026-12-11T00:45:09+05:30",
+        "points": null,
+        "relevanceScore": 58
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1054033",
+        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own,\" Huang's prepared remarks say. The new framework will give Nvidia ...",
+        "publishedAt": "2026-12-11T02:58:16+05:30",
+        "points": null,
+        "relevanceScore": 55
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3197894",
+        "title": "Nvidia’s stock gives back its Huang bump entirely",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "publishedAt": "2026-12-11T06:25:42+05:30",
+        "points": null,
+        "relevanceScore": 52
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3197785",
+        "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+        "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+        "publishedAt": "2026-12-11T02:50:03+05:30",
+        "points": null,
+        "relevanceScore": 52
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3197808",
+        "title": "Google engineer resigns over ‘reckless pace of AI development’",
+        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+        "publishedAt": "2026-12-11T02:44:59+05:30",
+        "points": null,
+        "relevanceScore": 52
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3197744",
+        "title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+        "publishedAt": "2026-12-11T00:19:39+05:30",
+        "points": null,
+        "relevanceScore": 52
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+        "title": "sqlite-utils 4.3",
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file. ...",
+        "publishedAt": "2026-12-11T04:47:18+05:30",
+        "points": null,
+        "relevanceScore": 47
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+        "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation. Tags: schema-migrations, sqlite, sqlite-utils",
+        "publishedAt": "2026-12-11T04:59:13+05:30",
+        "points": null,
+        "relevanceScore": 42
+      },
+      {
+        "id": "arstechnica-ai-https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "sourceName": "Ars Technica AI",
+        "sourceID": "arstechnica-ai",
+        "category": "AI Engineering",
+        "summary": "A critical Windows vulnerability is under mass exploitation by dozens of distinct adversaries who are attempting—successfully, in many cases—to breach organizations’ cloud infrastructure, steal their credentials, and install cryptominers and other types of malware. Microsoft patched the vulnerability on Tuesday as part of its monthly update cycle. Tracked as CVE-2026-142748 and under the name NemesIIS, the flaw affects Microsoft IIS ASP.NET, a web framework built on the Microsoft .NET Framework. Developers use it to build custom applications. ASP.NET is included in virtu...",
+        "publishedAt": "2026-12-11T02:32:53+05:30",
+        "points": null,
+        "relevanceScore": 34
+      }
+    ]
+  },
+  {
+    "key": "2026-12-10",
+    "label": "Yesterday (Dec 10)",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "articles": [
+      {
+        "id": "sa-7170910583146123003",
+        "title": "Google put Anthropic's models inside its own agent for business",
+        "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+        "sourceName": "Staying Ahead • blog.google",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Google Blog ▸Sundar Pichai published a letter on 9 December expanding the Gemini agent to businesses globally on web and mobile. It runs on the Gemini 4 family, goes directly into Google Workspace including Gmail's AI Inbox, and connects across Jira, Microsoft 365, Salesforce, ServiceNow and Slack, with BigQuery for data and Databricks and Snowflake in preview. An administrator can opt to include Claude Opus 5.5 and Claude Sonnet 5.5 today. The letter also previews minis, specialised coworker",
+        "publishedAt": "2026-12-10T14:20:36.427000+05:30",
+        "points": null,
+        "relevanceScore": 142
+      },
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
         "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -15,6 +166,18 @@
         "publishedAt": "2026-12-10T04:00:00+05:30",
         "points": null,
         "relevanceScore": 115
+      },
+      {
+        "id": "sa-8292716878888171377",
+        "title": "Claude can now carry on working while a slow tool is still running",
+        "url": "https://aiparabellum.com/claude-api-async-tools-slow-tool-calls/",
+        "sourceName": "Staying Ahead • aiparabellum.com",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "AI Parabellum ▸Anthropic made async tools generally available in the Messages API on 9 December, with the same feature in public beta in Managed Agents. The application answers a slow tool call with a result marked running, sends progress updates as further running results, and sends the real result for the same call when the work finishes. Claude gets a new built-in wait tool it calls when it has nothing useful to do, or it can simply end its turn. The example given is a 20 minute test suite",
+        "publishedAt": "2026-12-10T14:20:36.427000+05:30",
+        "points": null,
+        "relevanceScore": 101
       },
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
@@ -29,6 +192,30 @@
         "relevanceScore": 93
       },
       {
+        "id": "sa-7380084666311858583",
+        "title": "OpenAI put numbers on what one query costs in power and water",
+        "url": "https://groundtruth.day/news/openai-publishes-july-per-query-water-and-electricity-estimates.html",
+        "sourceName": "Staying Ahead • groundtruth.day",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Ground Truth ▸OpenAI published measured July 2026 figures for ChatGPT and Codex on 9 December. The median query used 0.33 Wh of electricity and 0.002 mL of data-centre water. The average was 2.9 Wh and 0.97 mL, and the 90th percentile was 2.7 Wh, so the mean sits above nine out of ten queries. For the electricity itself, water use at United States sites had a median of 0.91 mL. Average electricity per query fell 27% from March to July. <p style=\"font-family:'Fira Sans',sans-serif;font-wei",
+        "publishedAt": "2026-12-10T14:20:36.427000+05:30",
+        "points": null,
+        "relevanceScore": 91
+      },
+      {
+        "id": "sa-7888062075486565691",
+        "title": "A search engine built for agents tripled its price in seven months",
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "sourceName": "Staying Ahead • techcrunch.com",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "TechCrunch ▸Exa raised a 500 million dollar Series D at a 7 billion dollar valuation, announced on 9 December and led by Menlo Ventures, with TCV, Tiger Global, Evantic Capital and Sapphire Ventures reported as joining. Seven months ago it raised 250 million dollars at 2.2 billion, led by Andreessen Horowitz. Exa sells search built for AI agents rather than people, and says it now reaches past the web into flight status, financial documents, transit data and business directories. <p style",
+        "publishedAt": "2026-12-10T14:20:36.427000+05:30",
+        "points": null,
+        "relevanceScore": 91
+      },
+      {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/10/claude-model-4/",
         "title": "Quoting Claude Model 4",
         "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
@@ -39,6 +226,18 @@
         "publishedAt": "2026-12-10T13:05:15+05:30",
         "points": null,
         "relevanceScore": 81
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:0cvZ-pJV0Zo",
+        "title": "Claude Just Dropped Its Most INSANE Feature Yet (Here’s How to Use Explore)",
+        "url": "https://www.youtube.com/watch?v=0cvZ-pJV0Zo",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "📘 Free playbook: every prompt I typed word for word, the artifacts I started from, and a screenshot of every step: https://stayingahead.com/claude-explore-playbook Claude just launched Explore, a whole page of apps other people already built, like a little app store inside Claude. Press one button, Make your own, and you get your own copy that you can change just by chatting, with no code at all. In this video I take three artifacts from Explore and turn each one into a tool I actually use: a garden that tracks my YouTube comments, a sticker sheet that became a 30-day AI...",
+        "publishedAt": "2026-12-10T20:08:02+05:30",
+        "points": null,
+        "relevanceScore": 80
       },
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/9/running-local-llms/",
@@ -65,6 +264,30 @@
         "relevanceScore": 78
       },
       {
+        "id": "vaibhav-sisinty-yt-yt:video:SMJZxihJm00",
+        "title": "Google’s Nano-Banana 3 Just Solved AI’s Biggest Photo Problem! 🤯",
+        "url": "https://www.youtube.com/shorts/SMJZxihJm00",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🔗 Join our WhatsApp Community Get the latest AI updates, tips, and insights straight to your inbox: https://join.switchit.app/YT ⚠️ DISCLAIMER 🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content. 🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources. 📚 This content is educational and informational o...",
+        "publishedAt": "2026-12-10T13:55:01+05:30",
+        "points": null,
+        "relevanceScore": 75
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3197637",
+        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+        "publishedAt": "2026-12-10T20:28:02+05:30",
+        "points": null,
+        "relevanceScore": 72
+      },
+      {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
         "title": "datasette-llama-server-mac 1.1.1a0",
         "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
@@ -89,6 +312,54 @@
         "relevanceScore": 70
       },
       {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3197715",
+        "title": "Instinct brings its AI agent to Google Messages with RCS support",
+        "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+        "publishedAt": "2026-12-10T22:09:55+05:30",
+        "points": null,
+        "relevanceScore": 66
+      },
+      {
+        "id": "openai-news-https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "title": "Reconstructing molecular structures with AI",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "sourceName": "OpenAI",
+        "sourceID": "openai-news",
+        "category": "Frontier Labs",
+        "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+        "publishedAt": "2026-12-10T13:30:00+05:30",
+        "points": null,
+        "relevanceScore": 66
+      },
+      {
+        "id": "huggingface-blog-https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "title": "Training the next Olmo with Google Cloud TPUs",
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "sourceName": "Hugging Face",
+        "sourceID": "huggingface-blog",
+        "category": "Open Source",
+        "summary": "Open exact source link to read the full update.",
+        "publishedAt": "2026-12-10T20:35:52+05:30",
+        "points": null,
+        "relevanceScore": 64
+      },
+      {
+        "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "title": "New updates to SynthID Detector",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "sourceName": "Google AI Blog",
+        "sourceID": "google-ai-blog",
+        "category": "Frontier Labs",
+        "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+        "publishedAt": "2026-12-10T22:30:00+05:30",
+        "points": null,
+        "relevanceScore": 63
+      },
+      {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3197251",
         "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
         "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
@@ -101,131 +372,23 @@
         "relevanceScore": 60
       },
       {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3197273",
-        "title": "Former product chief at X launches trust infrastructure startup called Foil",
-        "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
+        "id": "theverge-ai-https://www.theverge.com/?p=1053553",
+        "title": "I wore Google’s trendy new AI glasses for a week",
+        "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
         "category": "Industry & Enterprise",
-        "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-        "publishedAt": "2026-12-10T03:56:39+05:30",
+        "summary": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters. Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top pick, a La Colombe a short walk away, looked great. But as I tried to relay this information to the person I was grabbing coffee with, Gemini kept butting in. And on our short walk to the cafe, t...",
+        "publishedAt": "2026-12-10T23:58:22+05:30",
         "points": null,
-        "relevanceScore": 56
-      },
-      {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3197455",
-        "title": "Nvidia just issued a slew of new warnings about problems with its business",
-        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-        "publishedAt": "2026-12-10T06:08:14+05:30",
-        "points": null,
-        "relevanceScore": 52
-      },
-      {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3197414",
-        "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-        "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-        "publishedAt": "2026-12-10T03:18:56+05:30",
-        "points": null,
-        "relevanceScore": 52
-      },
-      {
-        "id": "arstechnica-ai-https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-        "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-        "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-        "sourceName": "Ars Technica AI",
-        "sourceID": "arstechnica-ai",
-        "category": "AI Engineering",
-        "summary": "Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users’ files to LinkedIn. Last month, a Bluesky user reported finding “multiple trackers loaded on the interface for browsing uploaded files, including one for LinkedIn” on the enterprise storage service. Security researcher Simon Fondrie-Teitler shared purported screenshots showing the behavior when accessing B2’s file browsing page. He explained: It sends data to https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g when you click on the name of a file. But wha...",
-        "publishedAt": "2026-12-10T00:54:38+05:30",
-        "points": null,
-        "relevanceScore": 47
-      },
-      {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3197200",
-        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-        "publishedAt": "2026-12-10T02:47:22+05:30",
-        "points": null,
-        "relevanceScore": 46
-      },
-      {
-        "id": "simon-willison-https://simonwillison.net/2026/Dec/10/donate/",
-        "title": "PSF Fundraiser campaign for 2026",
-        "url": "https://simonwillison.net/2026/Dec/10/donate/",
-        "sourceName": "Simon Willison",
-        "sourceID": "simon-willison",
-        "category": "AI Engineering",
-        "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there, make your own snake, and donate some money to help support Python and the Python ecosystem! Tags: python, psf",
-        "publishedAt": "2026-12-10T07:09:20+05:30",
-        "points": null,
-        "relevanceScore": 42
-      },
-      {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3196905",
-        "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-        "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-        "publishedAt": "2026-12-10T07:30:00+05:30",
-        "points": null,
-        "relevanceScore": 32
-      },
-      {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3197412",
-        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-        "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-        "publishedAt": "2026-12-10T03:49:32+05:30",
-        "points": null,
-        "relevanceScore": 32
-      },
-      {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3197286",
-        "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-        "publishedAt": "2026-12-10T02:23:13+05:30",
-        "points": null,
-        "relevanceScore": 32
-      },
-      {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3197301",
-        "title": "AI’s Jevons paradox may be losing steam",
-        "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-        "publishedAt": "2026-12-10T01:34:30+05:30",
-        "points": null,
-        "relevanceScore": 32
+        "relevanceScore": 58
       }
     ]
   },
   {
     "key": "2026-12-09",
-    "label": "Yesterday (Dec 9)",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "label": "Wed, Dec 9",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -289,7 +452,7 @@
       },
       {
         "id": "vaibhav-sisinty-yt-yt:video:6PsQb-ENdvU",
-        "title": "This Is the Craziest Google AI Update Right Now (12 New Nano Banana 3 Features + Antigravity)",
+        "title": "Google’s New FREE Image AI Is Insane, And Here’s How To Use It",
         "url": "https://www.youtube.com/watch?v=6PsQb-ENdvU",
         "sourceName": "Vaibhav Sisinty",
         "sourceID": "vaibhav-sisinty-yt",
@@ -472,7 +635,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -719,7 +882,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -966,7 +1129,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -1093,7 +1256,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -1304,7 +1467,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -1551,7 +1714,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -1798,7 +1961,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -1985,7 +2148,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -2232,7 +2395,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -2479,7 +2642,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -2726,7 +2889,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -2877,7 +3040,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -2956,7 +3119,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -2975,7 +3138,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -3090,7 +3253,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -3157,7 +3320,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -3176,7 +3339,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -3195,7 +3358,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -3274,7 +3437,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -3425,7 +3588,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -3576,7 +3739,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -3679,7 +3842,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -3854,7 +4017,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -3921,7 +4084,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -4024,7 +4187,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -4151,7 +4314,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -4350,7 +4513,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -4417,7 +4580,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -4436,7 +4599,7 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -4503,7 +4666,7 @@
   {
     "key": "2026-11-05",
     "label": "Thu, Nov 5",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-cyber",
@@ -4630,7 +4793,7 @@
   {
     "key": "2026-11-04",
     "label": "Wed, Nov 4",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-images-2-6",
@@ -4721,7 +4884,7 @@
   {
     "key": "2026-11-03",
     "label": "Tue, Nov 3",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
@@ -4824,7 +4987,7 @@
   {
     "key": "2026-11-02",
     "label": "Mon, Nov 2",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/grid-protectors-program",
@@ -4915,7 +5078,7 @@
   {
     "key": "2026-10-30",
     "label": "Fri, Oct 30",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/community-safety-report-and-new-protections-for-teens",
@@ -4970,7 +5133,7 @@
   {
     "key": "2026-10-29",
     "label": "Thu, Oct 29",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/how-we-detect-frontier-model-misalignment",
@@ -5085,7 +5248,7 @@
   {
     "key": "2026-10-28",
     "label": "Wed, Oct 28",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
@@ -5140,7 +5303,7 @@
   {
     "key": "2026-10-27",
     "label": "Tue, Oct 27",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
+    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/oracle-apps-in-chatgpt",
@@ -5167,30 +5330,6 @@
         "relevanceScore": 72
       },
       {
-        "id": "openai-news-https://openai.com/index/greptile-code-review-codex-astra",
-        "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-        "url": "https://openai.com/index/greptile-code-review-codex-astra",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework.",
-        "publishedAt": "2026-10-27T03:30:00+05:30",
-        "points": null,
-        "relevanceScore": 70
-      },
-      {
-        "id": "openai-news-https://openai.com/index/check-point-daybreak",
-        "title": "How Check Point accelerates vulnerability research with Daybreak",
-        "url": "https://openai.com/index/check-point-daybreak",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "With OpenAI Daybreak, Check Point speeds up the research behind new security protections, enabling its analysts to turn vulnerability intelligence into customer defenses faster.",
-        "publishedAt": "2026-10-27T05:30:00+05:30",
-        "points": null,
-        "relevanceScore": 58
-      },
-      {
         "id": "deepmind-blog-https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
         "title": "Genie 4: A new generation of world simulation",
         "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
@@ -5201,61 +5340,6 @@
         "publishedAt": "2026-10-27T21:31:38+05:30",
         "points": null,
         "relevanceScore": 53
-      }
-    ]
-  },
-  {
-    "key": "2026-10-26",
-    "label": "Mon, Oct 26",
-    "updatedAt": "2026-12-10T13:38:14.470708+05:30",
-    "articles": [
-      {
-        "id": "openai-news-https://openai.com/index/introducing-gpt-6-1-terra",
-        "title": "Introducing GPT-6.1 Terra",
-        "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "Delivering fast and capable computer use at scale",
-        "publishedAt": "2026-10-26T23:30:00+05:30",
-        "points": null,
-        "relevanceScore": 84
-      },
-      {
-        "id": "openai-news-https://openai.com/index/chatgpt-expanding-world-of-work",
-        "title": "ChatGPT’s expanding world of work",
-        "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "Explore OpenAI Signals data on 165 work activities across nearly 100 countries, revealing how people use ChatGPT for work and how usage changes over time.",
-        "publishedAt": "2026-10-26T15:30:00+05:30",
-        "points": null,
-        "relevanceScore": 78
-      },
-      {
-        "id": "openai-news-https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-        "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-        "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "CodeRabbit uses GPT-6.1 Sol to investigate security risks across complex codebases. Its security agent helps developers review findings and proposed fixes.",
-        "publishedAt": "2026-10-26T19:15:00+05:30",
-        "points": null,
-        "relevanceScore": 75
-      },
-      {
-        "id": "openai-news-https://openai.com/index/building-scientific-understanding-with-academic-communities",
-        "title": "Working with academic communities to build scientific understanding",
-        "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "OpenAI shares model results on the Kakeya conjecture, Exponential Time Hypothesis, and quantum chromodynamics—and how researchers can verify and build on them.",
-        "publishedAt": "2026-10-26T20:00:00+05:30",
-        "points": null,
-        "relevanceScore": 63
       }
     ]
   }
