@@ -1,9 +1,52 @@
 [
   {
-    "key": "2026-12-11",
-    "label": "Today (Dec 11)",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "key": "2026-12-12",
+    "label": "Today (Dec 12)",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1054987",
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstruct...",
+        "publishedAt": "2026-12-12T00:41:01+05:30",
+        "points": null,
+        "relevanceScore": 75
+      }
+    ]
+  },
+  {
+    "key": "2026-12-11",
+    "label": "Yesterday (Dec 11)",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "articles": [
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:kgycqNmuw30",
+        "title": "Forget Claude Editing, Google Antigravity Just Beat It (Free Skills Inside)",
+        "url": "https://www.youtube.com/watch?v=kgycqNmuw30",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "📘 Free playbook (41 pages): every prompt from this video word for word, all five add-on skill links and every install command: https://stayingahead.com/antigravity-editing-playbook Learn to edit videos with Google Antigravity, from total beginner to pro. In this tutorial I make five finished films in five famous styles: a Zack D. style 3D explainer, a Vox style map documentary about the Suez Canal, a SaaS launch film, a Zelva style 3D story and a photoreal Blender trailer. I never drag a single clip on a timeline or set a keyframe. All five come from the same seven-step ...",
+        "publishedAt": "2026-12-11T21:01:50+05:30",
+        "points": null,
+        "relevanceScore": 105
+      },
+      {
+        "id": "sa-4947861679887878462",
+        "title": "Claude's agent that acts without being asked is now a paid feature",
+        "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+        "sourceName": "Staying Ahead • claude.com",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Anthropic changelog ▸Anthropic took Claude Duet out of research preview on 10 December, with no waitlist. Its description: a proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked. It is on Pro, Max and Ultra from yesterday, and turns on for Team plans on 17 December, with owners able to switch it on sooner or keep it off. It runs on iOS, Android, Mac and the web. It is not available in the EEA, the United Kingdom or Switzerland",
+        "publishedAt": "2026-12-11T11:35:50.459000+05:30",
+        "points": null,
+        "relevanceScore": 100
+      },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1053977",
         "title": "Google’s new Gemini transcription models are built right into the app",
@@ -15,6 +58,30 @@
         "publishedAt": "2026-12-11T01:16:23+05:30",
         "points": null,
         "relevanceScore": 99
+      },
+      {
+        "id": "sa-1386121156789174811",
+        "title": "Eleven labs were graded on existential safety and none got above a D minus",
+        "url": "https://futureoflife.org/ai-safety-index-winter-2026/",
+        "sourceName": "Staying Ahead • futureoflife.org",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Future of Life Institute ▸The Future of Life Institute published its Winter 2026 AI Safety Index, graded by a panel of seven named experts including Stuart Russell and David Krueger. Anthropic leads overall at C, down from C plus. Google DeepMind and OpenAI are both at D plus, both down from C. SpaceXSI, formerly xAI, is the only F overall. Seven of the eleven fail existential safety outright, and the index states that no company has a quantitative plan for preventing loss of control of the s",
+        "publishedAt": "2026-12-11T11:35:50.459000+05:30",
+        "points": null,
+        "relevanceScore": 98
+      },
+      {
+        "id": "sa-7045536442191812166",
+        "title": "Anthropic raised its own risk rating and stopped its next training run",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "sourceName": "Staying Ahead • anthropic.com",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Anthropic ▸Anthropic updated two risk assessments from its August report on 10 December. Automated AI research and development moves from low to uncertain. Its wording: we can no longer confidently say that the risk is low, although we think calling it medium or high would be an overstatement. Misalignment stays at low but has risen, because its current best model, which it calls Model 7, is substantially more capable. It has delayed pretraining for its next frontier model until January, and",
+        "publishedAt": "2026-12-11T11:35:50.459000+05:30",
+        "points": null,
+        "relevanceScore": 88
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1054113",
@@ -29,6 +96,54 @@
         "relevanceScore": 88
       },
       {
+        "id": "sa-6096237490863361520",
+        "title": "Nvidia wants to stop selling its systems abroad and start owning them",
+        "url": "https://letsdatascience.com/news/jensen-huang-tells-congress-nvidia-will-retain-ownership-of-1c9cc98c",
+        "sourceName": "Staying Ahead • letsdatascience.com",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Let's Data Science ▸Jensen Huang's prepared remarks for a classified House Intelligence Committee hearing on 10 December set out a framework for regional cloud providers. Nvidia would supply complete integrated systems and retain ownership for their entire useful life. His words: retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it. Providers would have to disclose end users, obtain any required Commerce Department licences",
+        "publishedAt": "2026-12-11T11:35:50.459000+05:30",
+        "points": null,
+        "relevanceScore": 78
+      },
+      {
+        "id": "openai-news-https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "sourceName": "OpenAI",
+        "sourceID": "openai-news",
+        "category": "Frontier Labs",
+        "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+        "publishedAt": "2026-12-11T05:30:00+05:30",
+        "points": null,
+        "relevanceScore": 70
+      },
+      {
+        "id": "huggingface-blog-https://huggingface.co/blog/hf-s3ream",
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "sourceName": "Hugging Face",
+        "sourceID": "huggingface-blog",
+        "category": "Open Source",
+        "summary": "Open exact source link to read the full update.",
+        "publishedAt": "2026-12-11T05:30:00+05:30",
+        "points": null,
+        "relevanceScore": 64
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1053803",
+        "title": "Meta’s Muse Charm is a little too cute",
+        "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Aw, just look at that guy. The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't mediated by Apple or Google. But as for, like, real people? I'm confused. The Muse Charm looks like an oversized smartwatch without a strap, but it doesn't do many of the things I use my smartwatch for, like relaying my notifications when my phone is somewhere else. It's a little machine desig...",
+        "publishedAt": "2026-12-11T03:38:20+05:30",
+        "points": null,
+        "relevanceScore": 58
+      },
+      {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
         "title": "The Open Data Behind Nemotron Models",
         "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -39,6 +154,18 @@
         "publishedAt": "2026-12-11T00:45:09+05:30",
         "points": null,
         "relevanceScore": 58
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:sOz1uEHuNGQ",
+        "title": "AI Found a 32-Year-Old Secret Inside This 1994 Jeep! (And Added Eco Mode) 🤯",
+        "url": "https://www.youtube.com/shorts/sOz1uEHuNGQ",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🔗 Join our WhatsApp Community Get the latest AI updates, tips, and insights straight to your inbox: https://join.switchit.app/YT ⚠️ DISCLAIMER 🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content. 🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources. 📚 This content is educational and informational o...",
+        "publishedAt": "2026-12-11T12:48:04+05:30",
+        "points": null,
+        "relevanceScore": 55
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1054033",
@@ -59,7 +186,7 @@
         "sourceName": "TechCrunch AI",
         "sourceID": "techcrunch-ai",
         "category": "Industry & Enterprise",
-        "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
         "publishedAt": "2026-12-11T06:25:42+05:30",
         "points": null,
         "relevanceScore": 52
@@ -101,6 +228,18 @@
         "relevanceScore": 52
       },
       {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+        "title": "Unpatched critical vulnerabilities in orjson",
+        "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson. According to gitranks it's the 155th most popular package on PyPI, with 227 million monthl...",
+        "publishedAt": "2026-12-11T14:00:19+05:30",
+        "points": null,
+        "relevanceScore": 47
+      },
+      {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/10/sqlite-utils/",
         "title": "sqlite-utils 4.3",
         "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
@@ -113,35 +252,23 @@
         "relevanceScore": 47
       },
       {
-        "id": "simon-willison-https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-        "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-        "sourceName": "Simon Willison",
-        "sourceID": "simon-willison",
-        "category": "AI Engineering",
-        "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation. Tags: schema-migrations, sqlite, sqlite-utils",
-        "publishedAt": "2026-12-11T04:59:13+05:30",
+        "id": "huggingface-blog-https://huggingface.co/blog/training-swarms-part-2",
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
+        "sourceName": "Hugging Face",
+        "sourceID": "huggingface-blog",
+        "category": "Open Source",
+        "summary": "Open exact source link to read the full update.",
+        "publishedAt": "2026-12-11T05:30:00+05:30",
         "points": null,
-        "relevanceScore": 42
-      },
-      {
-        "id": "arstechnica-ai-https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-        "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-        "sourceName": "Ars Technica AI",
-        "sourceID": "arstechnica-ai",
-        "category": "AI Engineering",
-        "summary": "A critical Windows vulnerability is under mass exploitation by dozens of distinct adversaries who are attempting—successfully, in many cases—to breach organizations’ cloud infrastructure, steal their credentials, and install cryptominers and other types of malware. Microsoft patched the vulnerability on Tuesday as part of its monthly update cycle. Tracked as CVE-2026-142748 and under the name NemesIIS, the flaw affects Microsoft IIS ASP.NET, a web framework built on the Microsoft .NET Framework. Developers use it to build custom applications. ASP.NET is included in virtu...",
-        "publishedAt": "2026-12-11T02:32:53+05:30",
-        "points": null,
-        "relevanceScore": 34
+        "relevanceScore": 44
       }
     ]
   },
   {
     "key": "2026-12-10",
-    "label": "Yesterday (Dec 10)",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "label": "Thu, Dec 10",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -388,7 +515,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -635,7 +762,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -882,7 +1009,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -946,7 +1073,7 @@
       },
       {
         "id": "vaibhav-sisinty-yt-yt:video:bprl-MykwXQ",
-        "title": "Hermes AI Agent Is Way Better Than It Looks (10 New Features Worth Trying)",
+        "title": "The Hermes AI Agent Update Nobody Is Talking About (10 New Features Explained)",
         "url": "https://www.youtube.com/watch?v=bprl-MykwXQ",
         "sourceName": "Vaibhav Sisinty",
         "sourceID": "vaibhav-sisinty-yt",
@@ -1129,7 +1256,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -1256,7 +1383,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -1467,7 +1594,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -1714,7 +1841,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -1961,7 +2088,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -2148,7 +2275,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -2395,7 +2522,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -2642,7 +2769,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -2889,7 +3016,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -3040,7 +3167,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -3119,7 +3246,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -3138,7 +3265,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -3253,7 +3380,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -3320,7 +3447,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -3339,7 +3466,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -3358,7 +3485,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -3437,7 +3564,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -3588,7 +3715,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -3739,7 +3866,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -3842,7 +3969,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -4017,7 +4144,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -4084,7 +4211,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -4187,7 +4314,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -4314,7 +4441,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -4513,7 +4640,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -4580,7 +4707,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -4599,7 +4726,7 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -4666,7 +4793,7 @@
   {
     "key": "2026-11-05",
     "label": "Thu, Nov 5",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-cyber",
@@ -4793,7 +4920,7 @@
   {
     "key": "2026-11-04",
     "label": "Wed, Nov 4",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-images-2-6",
@@ -4884,7 +5011,7 @@
   {
     "key": "2026-11-03",
     "label": "Tue, Nov 3",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
@@ -4987,7 +5114,7 @@
   {
     "key": "2026-11-02",
     "label": "Mon, Nov 2",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/grid-protectors-program",
@@ -5078,7 +5205,7 @@
   {
     "key": "2026-10-30",
     "label": "Fri, Oct 30",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/community-safety-report-and-new-protections-for-teens",
@@ -5133,7 +5260,7 @@
   {
     "key": "2026-10-29",
     "label": "Thu, Oct 29",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/how-we-detect-frontier-model-misalignment",
@@ -5248,7 +5375,7 @@
   {
     "key": "2026-10-28",
     "label": "Wed, Oct 28",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
+    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
@@ -5297,49 +5424,6 @@
         "publishedAt": "2026-10-28T15:30:00+05:30",
         "points": null,
         "relevanceScore": 50
-      }
-    ]
-  },
-  {
-    "key": "2026-10-27",
-    "label": "Tue, Oct 27",
-    "updatedAt": "2026-12-11T07:57:05.854989+05:30",
-    "articles": [
-      {
-        "id": "openai-news-https://openai.com/index/oracle-apps-in-chatgpt",
-        "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-        "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "OpenAI and Oracle are expanding their partnership to bring business applications and AI agents into ChatGPT and power new Oracle offerings.",
-        "publishedAt": "2026-10-27T12:30:00+05:30",
-        "points": null,
-        "relevanceScore": 100
-      },
-      {
-        "id": "huggingface-blog-https://huggingface.co/blog/LiquidAI/lfm3",
-        "title": "Build specialized multimodal models with LFM3",
-        "url": "https://huggingface.co/blog/LiquidAI/lfm3",
-        "sourceName": "Hugging Face",
-        "sourceID": "huggingface-blog",
-        "category": "Open Source",
-        "summary": "Open exact source link to read the full update.",
-        "publishedAt": "2026-10-27T22:46:52+05:30",
-        "points": null,
-        "relevanceScore": 72
-      },
-      {
-        "id": "deepmind-blog-https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-        "title": "Genie 4: A new generation of world simulation",
-        "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-        "sourceName": "Google DeepMind",
-        "sourceID": "deepmind-blog",
-        "category": "Frontier Labs",
-        "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-        "publishedAt": "2026-10-27T21:31:38+05:30",
-        "points": null,
-        "relevanceScore": 53
       }
     ]
   }
