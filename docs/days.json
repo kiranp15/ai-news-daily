@@ -2,8 +2,44 @@
   {
     "key": "2026-12-12",
     "label": "Today (Dec 12)",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "title": "GPT-6.3 Astra",
+        "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max, but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1...",
+        "publishedAt": "2026-12-12T04:00:41+05:30",
+        "points": null,
+        "relevanceScore": 96
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:ttEIwN6YFa0",
+        "title": "OpenAI Just Dropped GPT-6.3 Astra... And It Can Actually HEAR You! 🤯",
+        "url": "https://www.youtube.com/shorts/ttEIwN6YFa0",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🔗 Join our WhatsApp Community Get the latest AI updates, tips, and insights straight to your inbox: https://join.switchit.app/YT ⚠️ DISCLAIMER 🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content. 🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources. 📚 This content is educational and informational o...",
+        "publishedAt": "2026-12-12T12:35:05+05:30",
+        "points": null,
+        "relevanceScore": 95
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1055315",
+        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file...",
+        "publishedAt": "2026-12-12T04:43:05+05:30",
+        "points": null,
+        "relevanceScore": 86
+      },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1054987",
         "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
@@ -12,29 +48,89 @@
         "sourceID": "theverge-ai",
         "category": "Industry & Enterprise",
         "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstruct...",
-        "publishedAt": "2026-12-12T00:41:01+05:30",
+        "publishedAt": "2026-12-12T02:35:42+05:30",
         "points": null,
         "relevanceScore": 75
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+        "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+        "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite, youtub...",
+        "publishedAt": "2026-12-12T05:22:35+05:30",
+        "points": null,
+        "relevanceScore": 69
+      },
+      {
+        "id": "openai-news-https://openai.com/index/introducing-gpt-6-3-astra",
+        "title": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "sourceName": "OpenAI",
+        "sourceID": "openai-news",
+        "category": "Frontier Labs",
+        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "publishedAt": "2026-12-12T00:30:00+05:30",
+        "points": null,
+        "relevanceScore": 69
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+        "title": "datasette-graphql 3.2a0",
+        "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video. Tags: datasette, graphql",
+        "publishedAt": "2026-12-12T02:46:05+05:30",
+        "points": null,
+        "relevanceScore": 52
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3198032",
+        "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+        "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+        "publishedAt": "2026-12-12T05:41:21+05:30",
+        "points": null,
+        "relevanceScore": 37
+      },
+      {
+        "id": "arstechnica-ai-https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "title": "VMware now requires “entitlement-verified logins” to access support articles",
+        "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "sourceName": "Ars Technica AI",
+        "sourceID": "arstechnica-ai",
+        "category": "AI Engineering",
+        "summary": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. For decades, VMware KB has served as a centralized repository of articles for teaching VMware users and IT professionals about products, troubleshooting, and error messages and as a way to communicate problems, like known product issues. VMware has previously referred to KB as “at the very core of VMware Knowledge Management.” This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some use...",
+        "publishedAt": "2026-12-12T02:51:37+05:30",
+        "points": null,
+        "relevanceScore": 34
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3198112",
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+        "publishedAt": "2026-12-12T02:27:05+05:30",
+        "points": null,
+        "relevanceScore": 32
       }
     ]
   },
   {
     "key": "2026-12-11",
     "label": "Yesterday (Dec 11)",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
-      {
-        "id": "vaibhav-sisinty-yt-yt:video:kgycqNmuw30",
-        "title": "Forget Claude Editing, Google Antigravity Just Beat It (Free Skills Inside)",
-        "url": "https://www.youtube.com/watch?v=kgycqNmuw30",
-        "sourceName": "Vaibhav Sisinty",
-        "sourceID": "vaibhav-sisinty-yt",
-        "category": "AI Engineering",
-        "summary": "📘 Free playbook (41 pages): every prompt from this video word for word, all five add-on skill links and every install command: https://stayingahead.com/antigravity-editing-playbook Learn to edit videos with Google Antigravity, from total beginner to pro. In this tutorial I make five finished films in five famous styles: a Zack D. style 3D explainer, a Vox style map documentary about the Suez Canal, a SaaS launch film, a Zelva style 3D story and a photoreal Blender trailer. I never drag a single clip on a timeline or set a keyframe. All five come from the same seven-step ...",
-        "publishedAt": "2026-12-11T21:01:50+05:30",
-        "points": null,
-        "relevanceScore": 105
-      },
       {
         "id": "sa-4947861679887878462",
         "title": "Claude's agent that acts without being asked is now a paid feature",
@@ -94,6 +190,18 @@
         "publishedAt": "2026-12-11T03:29:56+05:30",
         "points": null,
         "relevanceScore": 88
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:kgycqNmuw30",
+        "title": "Google Antigravity Just Became a Whole New Video Editor (Free Skills Inside)",
+        "url": "https://www.youtube.com/watch?v=kgycqNmuw30",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "📘 Free playbook (41 pages): every prompt from this video word for word, all five add-on skill links and every install command: https://stayingahead.com/antigravity-editing-playbook Learn to edit videos with Google Antigravity, from total beginner to pro. In this tutorial I make five finished films in five famous styles: a Zack D. style 3D explainer, a Vox style map documentary about the Suez Canal, a SaaS launch film, a Zelva style 3D story and a photoreal Blender trailer. I never drag a single clip on a timeline or set a keyframe. All five come from the same seven-step ...",
+        "publishedAt": "2026-12-11T21:01:50+05:30",
+        "points": null,
+        "relevanceScore": 85
       },
       {
         "id": "sa-6096237490863361520",
@@ -268,7 +376,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -515,7 +623,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -762,7 +870,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -1009,7 +1117,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -1256,7 +1364,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -1383,7 +1491,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -1594,7 +1702,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -1841,7 +1949,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -2088,7 +2196,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -2275,7 +2383,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -2522,7 +2630,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -2769,7 +2877,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -3016,7 +3124,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -3167,7 +3275,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -3246,7 +3354,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -3265,7 +3373,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -3380,7 +3488,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -3447,7 +3555,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -3466,7 +3574,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -3485,7 +3593,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -3564,7 +3672,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -3715,7 +3823,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -3839,7 +3947,7 @@
       },
       {
         "id": "openai-news-https://openai.com/index/the-silent-consensus",
-        "title": "The Silent Consensus",
+        "title": "The silent consensus",
         "url": "https://openai.com/index/the-silent-consensus",
         "sourceName": "OpenAI",
         "sourceID": "openai-news",
@@ -3866,7 +3974,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -3969,7 +4077,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -4144,7 +4252,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -4211,7 +4319,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -4314,7 +4422,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -4441,7 +4549,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -4640,7 +4748,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -4707,7 +4815,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -4726,7 +4834,7 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -4793,7 +4901,7 @@
   {
     "key": "2026-11-05",
     "label": "Thu, Nov 5",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-cyber",
@@ -4920,7 +5028,7 @@
   {
     "key": "2026-11-04",
     "label": "Wed, Nov 4",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-images-2-6",
@@ -5011,7 +5119,7 @@
   {
     "key": "2026-11-03",
     "label": "Tue, Nov 3",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
@@ -5114,7 +5222,7 @@
   {
     "key": "2026-11-02",
     "label": "Mon, Nov 2",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/grid-protectors-program",
@@ -5205,7 +5313,7 @@
   {
     "key": "2026-10-30",
     "label": "Fri, Oct 30",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/community-safety-report-and-new-protections-for-teens",
@@ -5260,7 +5368,7 @@
   {
     "key": "2026-10-29",
     "label": "Thu, Oct 29",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/how-we-detect-frontier-model-misalignment",
@@ -5375,7 +5483,7 @@
   {
     "key": "2026-10-28",
     "label": "Wed, Oct 28",
-    "updatedAt": "2026-12-12T00:42:32.339878+05:30",
+    "updatedAt": "2026-12-12T15:58:32.843780+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
@@ -5400,30 +5508,6 @@
         "publishedAt": "2026-10-28T18:45:00+05:30",
         "points": null,
         "relevanceScore": 93
-      },
-      {
-        "id": "openai-news-https://openai.com/index/legora",
-        "title": "Legora is building the agentic operating system for legal work",
-        "url": "https://openai.com/index/legora",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-        "publishedAt": "2026-10-28T15:00:00+05:30",
-        "points": null,
-        "relevanceScore": 85
-      },
-      {
-        "id": "openai-news-https://openai.com/index/the-future-of-the-firm",
-        "title": "The future of the firm",
-        "url": "https://openai.com/index/the-future-of-the-firm",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "How AI might enter the org chart—beneath, beside, and between us.",
-        "publishedAt": "2026-10-28T15:30:00+05:30",
-        "points": null,
-        "relevanceScore": 50
       }
     ]
   }
