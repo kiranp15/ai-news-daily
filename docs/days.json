@@ -1,8 +1,63 @@
 [
   {
+    "key": "2026-12-14",
+    "label": "Today (Dec 14)",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
+    "articles": [
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the result...",
+        "publishedAt": "2026-12-14T03:46:51+05:30",
+        "points": null,
+        "relevanceScore": 92
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+        "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube, shot-scraper, coding-agents",
+        "publishedAt": "2026-12-14T05:15:15+05:30",
+        "points": null,
+        "relevanceScore": 75
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3198302",
+        "title": "Claude users’ biggest request is AI safety",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "publishedAt": "2026-12-14T01:03:17+05:30",
+        "points": null,
+        "relevanceScore": 60
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3198310",
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "publishedAt": "2026-12-14T03:21:05+05:30",
+        "points": null,
+        "relevanceScore": 51
+      }
+    ]
+  },
+  {
     "key": "2026-12-13",
-    "label": "Today (Dec 13)",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "label": "Yesterday (Dec 13)",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -104,8 +159,8 @@
   },
   {
     "key": "2026-12-12",
-    "label": "Yesterday (Dec 12)",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "label": "Sat, Dec 12",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -292,7 +347,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -539,7 +594,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -786,7 +841,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -1033,7 +1088,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -1280,7 +1335,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -1527,7 +1582,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -1654,7 +1709,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -1865,7 +1920,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -2112,7 +2167,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -2359,7 +2414,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -2546,7 +2601,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -2793,7 +2848,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -3040,7 +3095,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -3287,7 +3342,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -3438,7 +3493,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -3517,7 +3572,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -3536,7 +3591,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -3651,7 +3706,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -3718,7 +3773,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -3737,7 +3792,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -3756,7 +3811,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -3835,7 +3890,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -3986,7 +4041,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -4137,7 +4192,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -4240,7 +4295,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -4415,7 +4470,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -4482,7 +4537,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -4585,7 +4640,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -4712,7 +4767,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -4911,7 +4966,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -4978,7 +5033,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -4997,7 +5052,7 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -5064,7 +5119,7 @@
   {
     "key": "2026-11-05",
     "label": "Thu, Nov 5",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-cyber",
@@ -5191,7 +5246,7 @@
   {
     "key": "2026-11-04",
     "label": "Wed, Nov 4",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-images-2-6",
@@ -5282,7 +5337,7 @@
   {
     "key": "2026-11-03",
     "label": "Tue, Nov 3",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
@@ -5385,7 +5440,7 @@
   {
     "key": "2026-11-02",
     "label": "Mon, Nov 2",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/grid-protectors-program",
@@ -5476,7 +5531,7 @@
   {
     "key": "2026-10-30",
     "label": "Fri, Oct 30",
-    "updatedAt": "2026-12-13T22:44:10.324613+05:30",
+    "updatedAt": "2026-12-14T13:02:22.212894+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/community-safety-report-and-new-protections-for-teens",
@@ -5511,18 +5566,6 @@
         "category": "Frontier Labs",
         "summary": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
         "publishedAt": "2026-10-30T15:00:00+05:30",
-        "points": null,
-        "relevanceScore": 58
-      },
-      {
-        "id": "openai-news-https://openai.com/index/fair-use-benefits-everyone",
-        "title": "Fair use benefits everyone",
-        "url": "https://openai.com/index/fair-use-benefits-everyone",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
-        "publishedAt": "2026-10-30T05:30:00+05:30",
         "points": null,
         "relevanceScore": 58
       }
