@@ -2,8 +2,56 @@
   {
     "key": "2026-12-16",
     "label": "Today (Dec 16)",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
+      {
+        "id": "sa-1571800827684840175",
+        "title": "Google's music model now writes the plan before it writes the song",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+        "sourceName": "Staying Ahead • blog.google",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Google Blog ▸Google launched Lyria 4 on 15 December in Flow Music. Before generating a single note it maps out a structured outline, setting structure, tempo, instruments, style and lyrics for tracks up to five minutes. It takes audio references: vocal samples, instrument riffs, drum loops or hummed melodies. It can isolate or replace instruments and vocals, rework a single moment without starting over, rewrite specific lines while keeping the melody, and translate lyrics into other languages",
+        "publishedAt": "2026-12-16T13:19:48.549000+05:30",
+        "points": null,
+        "relevanceScore": 97
+      },
+      {
+        "id": "sa-443788015862830949",
+        "title": "Three AI companies found a Moscow firm recruiting men for the war",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "sourceName": "Staying Ahead • anthropic.com",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Anthropic ▸Anthropic published a report on 15 December assessing with high confidence that Skala Technologies LLC, a Moscow software company registered on 23 July 2026, was a front for a military recruitment operation. Claude was used to build a customer database that scored recruits by travel readiness, write recruiter scripts in English, French and Spanish, plan transit routes, rehearse cover stories for border agents, run payroll for about 52 staff, and build an Android app called OneClick",
+        "publishedAt": "2026-12-16T13:19:48.549000+05:30",
+        "points": null,
+        "relevanceScore": 84
+      },
+      {
+        "id": "sa-5253534604534749364",
+        "title": "A company that reads model internals raised 200 million dollars",
+        "url": "https://chipdispatch.com/articles/ai-safety-auditor-goodfire-raises-200-million-at-2-1-billion-valuation",
+        "sourceName": "Staying Ahead • chipdispatch.com",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Chip Dispatch ▸Goodfire announced a 200 million dollar Series C on 15 December led by NEA, with Zanbato, Battery Ventures and Sound Ventures new in, and Lightspeed, Juniper, Menlo Park Ventures and Salesforce returning. Semafor reported the valuation at 2.1 billion. Founded in June 2024, Goodfire works on interpretability: it embeds staff inside client AI labs and audits what models are made of and how they behave. It is one of a small group of auditors OpenAI hired in November under new safe",
+        "publishedAt": "2026-12-16T13:19:48.549000+05:30",
+        "points": null,
+        "relevanceScore": 80
+      },
+      {
+        "id": "sa-4174617228091177267",
+        "title": "An Anthropic co-founder says the singularity started this summer",
+        "url": "https://newscord.org/article/jack-clark-says-anthropic-believes-singularity-began-this-summer-as-ai-advances--Story_20261215_Pointatwhichhumansca4e2631eb",
+        "sourceName": "Staying Ahead • newscord.org",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Newscord ▸Jack Clark, speaking at a conference his company organised in London, said he is preparing for the singularity, which we basically think started this summer. He said it is what he now spends all of his time on at Anthropic. His evidence is mathematics: he said the field is now running far ahead of humans' ability to understand the advances, and predicted the same pattern across the sciences. He is describing a change in the pace of research, not a measured point where machines passe",
+        "publishedAt": "2026-12-16T13:19:48.549000+05:30",
+        "points": null,
+        "relevanceScore": 78
+      },
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199191",
         "title": "A new kind of cyberattack is targeting coding agents",
@@ -11,10 +59,22 @@
         "sourceName": "TechCrunch AI",
         "sourceID": "techcrunch-ai",
         "category": "Industry & Enterprise",
-        "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+        "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
         "publishedAt": "2026-12-16T02:19:47+05:30",
         "points": null,
         "relevanceScore": 74
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:o3wQChrh56k",
+        "title": "Stop Using Chatbots! This New AI Agent Just Arrived in India (Muse Demo) 🚨",
+        "url": "https://www.youtube.com/shorts/o3wQChrh56k",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🔗 Join our WhatsApp Community Get the latest AI updates, tips, and insights straight to your inbox: https://join.switchit.app/YT ⚠️ DISCLAIMER 🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content. 🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources. 📚 This content is educational and informational o...",
+        "publishedAt": "2026-12-16T12:08:52+05:30",
+        "points": null,
+        "relevanceScore": 69
       },
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199070",
@@ -27,6 +87,18 @@
         "publishedAt": "2026-12-16T03:04:10+05:30",
         "points": null,
         "relevanceScore": 66
+      },
+      {
+        "id": "openai-news-https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "sourceName": "OpenAI",
+        "sourceID": "openai-news",
+        "category": "Frontier Labs",
+        "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+        "publishedAt": "2026-12-16T05:30:00+05:30",
+        "points": null,
+        "relevanceScore": 63
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1057060",
@@ -125,14 +197,14 @@
         "relevanceScore": 53
       },
       {
-        "id": "simon-willison-https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-        "title": "datasette-secrets 0.3a1",
-        "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/16/datasette/",
+        "title": "datasette 1.0a49",
+        "url": "https://simonwillison.net/2026/Dec/16/datasette/",
         "sourceName": "Simon Willison",
         "sourceID": "simon-willison",
         "category": "AI Engineering",
-        "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
-        "publishedAt": "2026-12-16T03:57:05+05:30",
+        "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies. This interface was...",
+        "publishedAt": "2026-12-16T11:00:37+05:30",
         "points": null,
         "relevanceScore": 52
       },
@@ -149,35 +221,35 @@
         "relevanceScore": 45
       },
       {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3199338",
-        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-        "publishedAt": "2026-12-16T05:18:41+05:30",
+        "id": "sa-3542239366402184187",
+        "title": "A machine wrote a proof of a 1993 problem and machines checked it",
+        "url": "https://kingy.ai/blog/openai-beal-conjecture-proof/",
+        "sourceName": "Staying Ahead • kingy.ai",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Kingy AI ▸OpenAI posted a 45-page manuscript on 14 December claiming a proof of Beal's conjecture, produced by an unnamed internal model, with a separate Lean formalisation that takes a different route to the same result. Andrew Sutherland, a mathematician at MIT, ran checks on it in an isolated environment with network access disabled and reported an overall pass, updated at 15:21 UTC on 15 December. A Lean replay, a lean4lean replay and an axioms log all came back clean across 925 modules,",
+        "publishedAt": "2026-12-16T13:19:48.549000+05:30",
         "points": null,
-        "relevanceScore": 32
+        "relevanceScore": 71
       },
       {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3197985",
-        "title": "Will a cuter robot get physical AI into homes faster?",
-        "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-        "publishedAt": "2026-12-16T01:58:45+05:30",
+        "id": "sa-7758681604647702104",
+        "title": "Perplexity says it is worth 35 billion dollars now",
+        "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+        "sourceName": "Staying Ahead • siliconangle.com",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "SiliconANGLE ▸Aravind Srinivas posted on 14 December that Perplexity had closed a round valuing it at 35 billion dollars with substantial backing from Nvidia. He gave figures: revenue up 4.5 times year on year, burn down 47%, gross margins up 19 points, more than half of revenue usage-based, and 48% from enterprise customers including 52 of the Fortune 100. He said the company processed more than a quadrillion tokens this year, 74% of them through its Computer and Teammates products. Its last",
+        "publishedAt": "2026-12-16T13:19:48.549000+05:30",
         "points": null,
-        "relevanceScore": 32
+        "relevanceScore": 66
       }
     ]
   },
   {
     "key": "2026-12-15",
     "label": "Yesterday (Dec 15)",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -190,6 +262,18 @@
         "publishedAt": "2026-12-15T12:04:42.374000+05:30",
         "points": null,
         "relevanceScore": 124
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:B0ORCHd6VBM",
+        "title": "ChatGPT Skydive Is Insane: OpenAI's New AI Agent Does Hours of Work in Minutes",
+        "url": "https://www.youtube.com/watch?v=B0ORCHd6VBM",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "📘 Free Skydive playbook: the voice commands that worked best for me, how to set it up, which jobs to hand it first, and creative ways to use it way beyond my tests: https://stayingahead.com/chatgpt-skydive OpenAI just launched Skydive, which is basically Jarvis mode for ChatGPT. It uses your Mac for you while you just talk to it. Instead of taking a screenshot before every click, it watches a live video of your screen and hears your voice the whole time, and OpenAI says it responds 17 times faster than its old computer use. Sam Altman put it this way: \"Skydive is very fa...",
+        "publishedAt": "2026-12-15T20:24:26+05:30",
+        "points": null,
+        "relevanceScore": 122
       },
       {
         "id": "sa-510172226090445911",
@@ -226,18 +310,6 @@
         "publishedAt": "2026-12-15T01:04:24+05:30",
         "points": null,
         "relevanceScore": 99
-      },
-      {
-        "id": "vaibhav-sisinty-yt-yt:video:B0ORCHd6VBM",
-        "title": "ChatGPT Skydive Is Finally Here: 5 Insane Use Cases That Save Hours",
-        "url": "https://www.youtube.com/watch?v=B0ORCHd6VBM",
-        "sourceName": "Vaibhav Sisinty",
-        "sourceID": "vaibhav-sisinty-yt",
-        "category": "AI Engineering",
-        "summary": "📘 Free Skydive playbook: the voice commands that worked best for me, how to set it up, which jobs to hand it first, and creative ways to use it way beyond my tests: https://stayingahead.com/chatgpt-skydive OpenAI just launched Skydive, which is basically Jarvis mode for ChatGPT. It uses your Mac for you while you just talk to it. Instead of taking a screenshot before every click, it watches a live video of your screen and hears your voice the whole time, and OpenAI says it responds 17 times faster than its old computer use. Sam Altman put it this way: \"Skydive is very fa...",
-        "publishedAt": "2026-12-15T20:24:26+05:30",
-        "points": null,
-        "relevanceScore": 96
       },
       {
         "id": "deepmind-blog-https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
@@ -424,7 +496,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -671,7 +743,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -774,7 +846,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -937,7 +1009,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -1184,7 +1256,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -1431,7 +1503,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -1678,7 +1750,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -1925,7 +1997,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -2172,7 +2244,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -2299,7 +2371,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -2510,7 +2582,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -2757,7 +2829,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -3004,7 +3076,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -3191,7 +3263,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -3438,7 +3510,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -3685,7 +3757,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -3932,7 +4004,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -4083,7 +4155,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -4162,7 +4234,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -4181,7 +4253,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -4296,7 +4368,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -4363,7 +4435,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -4382,7 +4454,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -4401,7 +4473,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -4480,7 +4552,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -4631,7 +4703,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -4782,7 +4854,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -4885,7 +4957,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -5060,7 +5132,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -5127,7 +5199,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -5230,7 +5302,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -5357,7 +5429,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -5556,7 +5628,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -5623,7 +5695,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -5642,7 +5714,7 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -5709,7 +5781,7 @@
   {
     "key": "2026-11-05",
     "label": "Thu, Nov 5",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-cyber",
@@ -5836,7 +5908,7 @@
   {
     "key": "2026-11-04",
     "label": "Wed, Nov 4",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-images-2-6",
@@ -5927,7 +5999,7 @@
   {
     "key": "2026-11-03",
     "label": "Tue, Nov 3",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
@@ -6030,7 +6102,7 @@
   {
     "key": "2026-11-02",
     "label": "Mon, Nov 2",
-    "updatedAt": "2026-12-16T06:27:49.259305+05:30",
+    "updatedAt": "2026-12-16T17:44:09.662614+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/grid-protectors-program",
