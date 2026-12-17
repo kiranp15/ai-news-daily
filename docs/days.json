@@ -2,8 +2,20 @@
   {
     "key": "2026-12-17",
     "label": "Today (Dec 17)",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+        "publishedAt": "2026-12-17T03:31:11+05:30",
+        "points": null,
+        "relevanceScore": 94
+      },
       {
         "id": "deepmind-blog-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
         "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -27,6 +39,42 @@
         "publishedAt": "2026-12-17T00:06:51+05:30",
         "points": null,
         "relevanceScore": 78
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3200117",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+        "publishedAt": "2026-12-17T05:51:58+05:30",
+        "points": null,
+        "relevanceScore": 72
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3200114",
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+        "publishedAt": "2026-12-17T06:39:22+05:30",
+        "points": null,
+        "relevanceScore": 57
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+        "title": "datasette-enrichments 0.7a0",
+        "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core. Enrichments also now integrate with Datasette Agent. You can ask your agent to help modify a table and, if there's an appropriate enrichmen...",
+        "publishedAt": "2026-12-17T04:07:40+05:30",
+        "points": null,
+        "relevanceScore": 57
       },
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199861",
@@ -53,13 +101,25 @@
         "relevanceScore": 50
       },
       {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+        "title": "xkcd 3338: Internet Friends",
+        "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history, xkcd, ai, generative-ai, llms",
+        "publishedAt": "2026-12-17T03:47:40+05:30",
+        "points": null,
+        "relevanceScore": 42
+      },
+      {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199892",
         "title": "State AGs say they don’t need new laws to rein in frontier AI",
         "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
         "sourceName": "TechCrunch AI",
         "sourceID": "techcrunch-ai",
         "category": "Industry & Enterprise",
-        "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+        "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
         "publishedAt": "2026-12-17T02:18:54+05:30",
         "points": null,
         "relevanceScore": 46
@@ -93,7 +153,7 @@
   {
     "key": "2026-12-16",
     "label": "Yesterday (Dec 16)",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -340,7 +400,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -587,7 +647,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -834,7 +894,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -937,7 +997,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -1100,7 +1160,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -1347,7 +1407,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -1594,7 +1654,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -1841,7 +1901,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -2088,7 +2148,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -2335,7 +2395,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -2462,7 +2522,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -2673,7 +2733,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -2920,7 +2980,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -3167,7 +3227,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -3354,7 +3414,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -3601,7 +3661,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -3848,7 +3908,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -4095,7 +4155,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -4246,7 +4306,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -4325,7 +4385,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -4344,7 +4404,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -4459,7 +4519,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -4526,7 +4586,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -4545,7 +4605,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -4564,7 +4624,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -4643,7 +4703,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -4794,7 +4854,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -4945,7 +5005,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -5048,7 +5108,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -5223,7 +5283,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -5290,7 +5350,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -5393,7 +5453,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -5520,7 +5580,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -5719,7 +5779,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -5786,7 +5846,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -5805,7 +5865,7 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -5872,7 +5932,7 @@
   {
     "key": "2026-11-05",
     "label": "Thu, Nov 5",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-cyber",
@@ -5999,7 +6059,7 @@
   {
     "key": "2026-11-04",
     "label": "Wed, Nov 4",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-images-2-6",
@@ -6090,7 +6150,7 @@
   {
     "key": "2026-11-03",
     "label": "Tue, Nov 3",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
@@ -6193,7 +6253,7 @@
   {
     "key": "2026-11-02",
     "label": "Mon, Nov 2",
-    "updatedAt": "2026-12-17T03:05:45.434497+05:30",
+    "updatedAt": "2026-12-17T07:37:22.346499+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/grid-protectors-program",
@@ -6232,18 +6292,6 @@
         "relevanceScore": 70
       },
       {
-        "id": "openai-news-https://openai.com/index/dan-driscoll-joins-openai",
-        "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-        "url": "https://openai.com/index/dan-driscoll-joins-openai",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies.",
-        "publishedAt": "2026-11-02T05:30:00+05:30",
-        "points": null,
-        "relevanceScore": 70
-      },
-      {
         "id": "openai-news-https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
         "title": "Rewarding defenders with bigger bug bounties",
         "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
@@ -6266,18 +6314,6 @@
         "publishedAt": "2026-11-02T14:30:00+05:30",
         "points": null,
         "relevanceScore": 60
-      },
-      {
-        "id": "openai-news-https://openai.com/index/qodo-codex-plugin",
-        "title": "Qodo builds context into AI code review with Codex",
-        "url": "https://openai.com/index/qodo-codex-plugin",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-        "publishedAt": "2026-11-02T05:30:00+05:30",
-        "points": null,
-        "relevanceScore": 55
       }
     ]
   }
