@@ -1,8 +1,14 @@
 [
   {
+    "key": "2026-12-19",
+    "label": "Today (Dec 19)",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "articles": []
+  },
+  {
     "key": "2026-12-18",
-    "label": "Today (Dec 18)",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "label": "Yesterday (Dec 18)",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -29,6 +35,30 @@
         "relevanceScore": 106
       },
       {
+        "id": "openai-news-https://openai.com/index/introducing-gpt-live-1-2",
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "sourceName": "OpenAI",
+        "sourceID": "openai-news",
+        "category": "Frontier Labs",
+        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "publishedAt": "2026-12-18T13:30:00+05:30",
+        "points": null,
+        "relevanceScore": 105
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:HraE-IWuSvQ",
+        "title": "How to Edit Videos with ChatGPT (Full GPT Astra Guide)",
+        "url": "https://www.youtube.com/watch?v=HraE-IWuSvQ",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "📘 Free playbook (every prompt, every plan + every tool to install): https://stayingahead.com/chatgpt-video-editing OpenAI says ChatGPT's new model is \"substantially better at creating and editing videos and animations\", so I moved my whole AI editing workflow into ChatGPT and made five films with it: a software launch ad, a history explainer with moving maps, a cartoon Short written in C++ code, a 3D film in Blender, and all four joined in After Effects. This is the full masterclass, from total beginner to pro. You'll learn the one habit that keeps the AI on track, the h...",
+        "publishedAt": "2026-12-18T22:02:54+05:30",
+        "points": null,
+        "relevanceScore": 101
+      },
+      {
         "id": "theverge-ai-https://www.theverge.com/?p=1059029",
         "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
@@ -53,6 +83,18 @@
         "relevanceScore": 80
       },
       {
+        "id": "openai-news-https://openai.com/index/how-we-built-intelligent-ui",
+        "title": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "sourceName": "OpenAI",
+        "sourceID": "openai-news",
+        "category": "Frontier Labs",
+        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "publishedAt": "2026-12-18T13:30:00+05:30",
+        "points": null,
+        "relevanceScore": 78
+      },
+      {
         "id": "vaibhav-sisinty-yt-yt:video:3kBpX1WSlls",
         "title": "Wait Until the Next Slide... This AI Presentation Is Insane! (Claude Design) 🚨",
         "url": "https://www.youtube.com/shorts/3kBpX1WSlls",
@@ -63,6 +105,18 @@
         "publishedAt": "2026-12-18T11:27:40+05:30",
         "points": null,
         "relevanceScore": 75
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3201021",
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "publishedAt": "2026-12-18T21:30:00+05:30",
+        "points": null,
+        "relevanceScore": 72
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1058449",
@@ -95,10 +149,22 @@
         "sourceName": "TechCrunch AI",
         "sourceID": "techcrunch-ai",
         "category": "Industry & Enterprise",
-        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
         "publishedAt": "2026-12-18T07:02:25+05:30",
         "points": null,
         "relevanceScore": 60
+      },
+      {
+        "id": "openai-news-https://openai.com/index/market-beyond-your-means",
+        "title": "Market beyond your means",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "sourceName": "OpenAI",
+        "sourceID": "openai-news",
+        "category": "Frontier Labs",
+        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "publishedAt": "2026-12-18T05:30:00+05:30",
+        "points": null,
+        "relevanceScore": 58
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1058421",
@@ -131,7 +197,7 @@
         "sourceName": "TechCrunch AI",
         "sourceID": "techcrunch-ai",
         "category": "Industry & Enterprise",
-        "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
         "publishedAt": "2026-12-18T03:46:36+05:30",
         "points": null,
         "relevanceScore": 57
@@ -183,73 +249,13 @@
         "publishedAt": "2026-12-18T05:57:27+05:30",
         "points": null,
         "relevanceScore": 50
-      },
-      {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3199724",
-        "title": "Small pipes could be a big business—if Autofac can automate it",
-        "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-        "publishedAt": "2026-12-18T01:00:32+05:30",
-        "points": null,
-        "relevanceScore": 45
-      },
-      {
-        "id": "huggingface-blog-https://huggingface.co/blog/allenai/molmo3-vllm",
-        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-        "sourceName": "Hugging Face",
-        "sourceID": "huggingface-blog",
-        "category": "Open Source",
-        "summary": "Open exact source link to read the full update.",
-        "publishedAt": "2026-12-18T00:54:18+05:30",
-        "points": null,
-        "relevanceScore": 44
-      },
-      {
-        "id": "simon-willison-https://simonwillison.net/2026/Dec/17/datasette-paper/",
-        "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-        "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-        "sourceName": "Simon Willison",
-        "sourceID": "simon-willison",
-        "category": "AI Engineering",
-        "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper. This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add cu...",
-        "publishedAt": "2026-12-18T02:44:21+05:30",
-        "points": null,
-        "relevanceScore": 42
-      },
-      {
-        "id": "theverge-ai-https://www.theverge.com/?p=1058656",
-        "title": "Congress found a guy they’re madder at than Jensen Huang",
-        "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-        "sourceName": "The Verge AI",
-        "sourceID": "theverge-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet. Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang, wh...",
-        "publishedAt": "2026-12-18T03:26:23+05:30",
-        "points": null,
-        "relevanceScore": 38
-      },
-      {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3200444",
-        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-        "publishedAt": "2026-12-18T06:32:00+05:30",
-        "points": null,
-        "relevanceScore": 32
       }
     ]
   },
   {
     "key": "2026-12-17",
-    "label": "Yesterday (Dec 17)",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "label": "Thu, Dec 17",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -496,7 +502,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -743,7 +749,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -990,7 +996,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -1237,7 +1243,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -1340,7 +1346,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -1503,7 +1509,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -1750,7 +1756,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -1997,7 +2003,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -2244,7 +2250,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -2341,6 +2347,18 @@
         "publishedAt": "2026-12-08T05:27:32+05:30",
         "points": null,
         "relevanceScore": 86
+      },
+      {
+        "id": "deepmind-blog-https://deepmind.google/blog/introducing-gemini-helium/",
+        "title": "Introducing Gemini Helium",
+        "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+        "sourceName": "Google DeepMind",
+        "sourceID": "deepmind-blog",
+        "category": "Frontier Labs",
+        "summary": "Open exact source link to read the full update.",
+        "publishedAt": "2026-12-08T19:50:38+05:30",
+        "points": null,
+        "relevanceScore": 82
       },
       {
         "id": "sa-7796250928450855136",
@@ -2473,25 +2491,13 @@
         "publishedAt": "2026-12-08T22:30:00+05:30",
         "points": null,
         "relevanceScore": 55
-      },
-      {
-        "id": "vaibhav-sisinty-yt-yt:video:GpIcT6eJyfw",
-        "title": "AI Just Automated a Centuries-Old Japanese Fishing Secret! ⚡",
-        "url": "https://www.youtube.com/shorts/GpIcT6eJyfw",
-        "sourceName": "Vaibhav Sisinty",
-        "sourceID": "vaibhav-sisinty-yt",
-        "category": "AI Engineering",
-        "summary": "🔗 Join our WhatsApp Community Get the latest AI updates, tips, and insights straight to your inbox: https://join.switchit.app/YT ⚠️ DISCLAIMER 🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content. 🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources. 📚 This content is educational and informational o...",
-        "publishedAt": "2026-12-08T11:36:15+05:30",
-        "points": null,
-        "relevanceScore": 55
       }
     ]
   },
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -2738,7 +2744,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -2865,7 +2871,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -3076,7 +3082,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -3323,7 +3329,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -3570,7 +3576,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -3757,7 +3763,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -4004,7 +4010,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -4251,7 +4257,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -4498,7 +4504,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -4649,7 +4655,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -4728,7 +4734,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -4747,7 +4753,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -4862,7 +4868,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -4929,7 +4935,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -4948,7 +4954,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -4967,7 +4973,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -5046,7 +5052,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -5197,7 +5203,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -5348,7 +5354,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -5451,7 +5457,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -5626,7 +5632,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -5693,7 +5699,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -5796,7 +5802,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -5923,7 +5929,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -6122,7 +6128,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -6189,7 +6195,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -6208,7 +6214,7 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -6275,7 +6281,7 @@
   {
     "key": "2026-11-05",
     "label": "Thu, Nov 5",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-cyber",
@@ -6402,7 +6408,7 @@
   {
     "key": "2026-11-04",
     "label": "Wed, Nov 4",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
+    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-images-2-6",
@@ -6485,37 +6491,6 @@
         "category": "Frontier Labs",
         "summary": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
         "publishedAt": "2026-11-04T12:30:00+05:30",
-        "points": null,
-        "relevanceScore": 58
-      }
-    ]
-  },
-  {
-    "key": "2026-11-03",
-    "label": "Tue, Nov 3",
-    "updatedAt": "2026-12-18T19:12:50.154755+05:30",
-    "articles": [
-      {
-        "id": "deepmind-blog-https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-        "title": "Agentic cheminformatics with Google Antigravity",
-        "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-        "sourceName": "Google DeepMind",
-        "sourceID": "deepmind-blog",
-        "category": "Frontier Labs",
-        "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-        "publishedAt": "2026-11-03T22:31:49+05:30",
-        "points": null,
-        "relevanceScore": 82
-      },
-      {
-        "id": "huggingface-blog-https://huggingface.co/blog/ibm-research/palette-deck-building",
-        "title": "Palette: teaching a small model to build decks in your design language",
-        "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-        "sourceName": "Hugging Face",
-        "sourceID": "huggingface-blog",
-        "category": "Open Source",
-        "summary": "Open exact source link to read the full update.",
-        "publishedAt": "2026-11-03T22:05:36+05:30",
         "points": null,
         "relevanceScore": 58
       }
