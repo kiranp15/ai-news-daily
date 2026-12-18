@@ -2,7 +2,7 @@
   {
     "key": "2026-12-18",
     "label": "Today (Dec 18)",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -24,9 +24,33 @@
         "sourceID": "theverge-ai",
         "category": "Industry & Enterprise",
         "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess...",
-        "publishedAt": "2026-12-18T01:31:21+05:30",
+        "publishedAt": "2026-12-18T06:07:57+05:30",
         "points": null,
         "relevanceScore": 68
+      },
+      {
+        "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "sourceName": "Hugging Face",
+        "sourceID": "huggingface-blog",
+        "category": "Open Source",
+        "summary": "Open exact source link to read the full update.",
+        "publishedAt": "2026-12-18T10:30:13+05:30",
+        "points": null,
+        "relevanceScore": 64
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3200852",
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+        "publishedAt": "2026-12-18T07:02:25+05:30",
+        "points": null,
+        "relevanceScore": 60
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1058421",
@@ -77,6 +101,30 @@
         "relevanceScore": 52
       },
       {
+        "id": "theverge-ai-https://www.theverge.com/?p=1058774",
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a...",
+        "publishedAt": "2026-12-18T07:31:55+05:30",
+        "points": null,
+        "relevanceScore": 50
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+        "title": "Quoting Gilad Edelman",
+        "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims ...",
+        "publishedAt": "2026-12-18T05:57:27+05:30",
+        "points": null,
+        "relevanceScore": 50
+      },
+      {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199724",
         "title": "Small pipes could be a big business—if Autofac can automate it",
         "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
@@ -125,6 +173,18 @@
         "relevanceScore": 38
       },
       {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3200444",
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "publishedAt": "2026-12-18T06:32:00+05:30",
+        "points": null,
+        "relevanceScore": 32
+      },
+      {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3200773",
         "title": "Mercor acknowledges customers paused projects after security incident",
         "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
@@ -133,6 +193,18 @@
         "category": "Industry & Enterprise",
         "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
         "publishedAt": "2026-12-18T02:28:38+05:30",
+        "points": null,
+        "relevanceScore": 32
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3200578",
+        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+        "publishedAt": "2026-12-18T01:25:41+05:30",
         "points": null,
         "relevanceScore": 32
       },
@@ -147,25 +219,13 @@
         "publishedAt": "2026-12-18T00:43:08+05:30",
         "points": null,
         "relevanceScore": 30
-      },
-      {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3200578",
-        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-        "publishedAt": "2026-12-18T01:25:41+05:30",
-        "points": null,
-        "relevanceScore": 32
       }
     ]
   },
   {
     "key": "2026-12-17",
     "label": "Yesterday (Dec 17)",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -412,7 +472,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -659,7 +719,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -906,7 +966,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -1153,7 +1213,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -1256,7 +1316,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -1419,7 +1479,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -1666,7 +1726,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -1913,7 +1973,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -2160,7 +2220,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -2407,7 +2467,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -2654,7 +2714,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -2781,7 +2841,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -2992,7 +3052,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -3239,7 +3299,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -3486,7 +3546,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -3673,7 +3733,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -3920,7 +3980,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -4167,7 +4227,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -4414,7 +4474,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -4565,7 +4625,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -4644,7 +4704,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -4663,7 +4723,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -4778,7 +4838,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -4845,7 +4905,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -4864,7 +4924,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -4883,7 +4943,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -4962,7 +5022,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -5113,7 +5173,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -5264,7 +5324,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -5367,7 +5427,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -5542,7 +5602,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -5609,7 +5669,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -5712,7 +5772,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -5839,7 +5899,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -6038,7 +6098,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -6105,7 +6165,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -6124,7 +6184,7 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -6191,7 +6251,7 @@
   {
     "key": "2026-11-05",
     "label": "Thu, Nov 5",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-cyber",
@@ -6318,7 +6378,7 @@
   {
     "key": "2026-11-04",
     "label": "Wed, Nov 4",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-images-2-6",
@@ -6409,7 +6469,7 @@
   {
     "key": "2026-11-03",
     "label": "Tue, Nov 3",
-    "updatedAt": "2026-12-18T05:55:25.751976+05:30",
+    "updatedAt": "2026-12-18T11:52:05.404718+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
