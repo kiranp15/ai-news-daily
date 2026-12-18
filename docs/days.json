@@ -2,13 +2,62 @@
   {
     "key": "2026-12-19",
     "label": "Today (Dec 19)",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
-    "articles": []
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
+    "articles": [
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3201173",
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "publishedAt": "2026-12-19T03:49:44+05:30",
+        "points": null,
+        "relevanceScore": 66
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3201329",
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "publishedAt": "2026-12-19T02:18:26+05:30",
+        "points": null,
+        "relevanceScore": 57
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+        "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+        "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data, youtube, datasette, datasette-lite",
+        "publishedAt": "2026-12-19T03:01:00+05:30",
+        "points": null,
+        "relevanceScore": 42
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1059671",
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg, and that failing to do so could result in legal action against them. That could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on co-fo...",
+        "publishedAt": "2026-12-19T04:07:33+05:30",
+        "points": null,
+        "relevanceScore": 30
+      }
+    ]
   },
   {
     "key": "2026-12-18",
     "label": "Yesterday (Dec 18)",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -57,6 +106,18 @@
         "publishedAt": "2026-12-18T22:02:54+05:30",
         "points": null,
         "relevanceScore": 101
+      },
+      {
+        "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "sourceName": "Google AI Blog",
+        "sourceID": "google-ai-blog",
+        "category": "Frontier Labs",
+        "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+        "publishedAt": "2026-12-18T21:30:00+05:30",
+        "points": null,
+        "relevanceScore": 93
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1059029",
@@ -115,6 +176,18 @@
         "category": "Industry & Enterprise",
         "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
         "publishedAt": "2026-12-18T21:30:00+05:30",
+        "points": null,
+        "relevanceScore": 72
+      },
+      {
+        "id": "openai-news-https://openai.com/index/human-oversight-of-ai-research",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "sourceName": "OpenAI",
+        "sourceID": "openai-news",
+        "category": "Frontier Labs",
+        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "publishedAt": "2026-12-18T17:00:00+05:30",
         "points": null,
         "relevanceScore": 72
       },
@@ -221,41 +294,17 @@
         "sourceName": "TechCrunch AI",
         "sourceID": "techcrunch-ai",
         "category": "Industry & Enterprise",
-        "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
         "publishedAt": "2026-12-18T02:22:29+05:30",
         "points": null,
         "relevanceScore": 52
-      },
-      {
-        "id": "theverge-ai-https://www.theverge.com/?p=1058774",
-        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-        "sourceName": "The Verge AI",
-        "sourceID": "theverge-ai",
-        "category": "Industry & Enterprise",
-        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a...",
-        "publishedAt": "2026-12-18T07:31:55+05:30",
-        "points": null,
-        "relevanceScore": 50
-      },
-      {
-        "id": "simon-willison-https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-        "title": "Quoting Gilad Edelman",
-        "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-        "sourceName": "Simon Willison",
-        "sourceID": "simon-willison",
-        "category": "AI Engineering",
-        "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims ...",
-        "publishedAt": "2026-12-18T05:57:27+05:30",
-        "points": null,
-        "relevanceScore": 50
       }
     ]
   },
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -283,7 +332,7 @@
       },
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3200622",
-        "title": "Mistral takes aim at China’s open AI dominance with two new models",
+        "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
         "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
         "sourceName": "TechCrunch AI",
         "sourceID": "techcrunch-ai",
@@ -502,7 +551,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -749,7 +798,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -996,7 +1045,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -1243,7 +1292,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -1346,7 +1395,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -1509,7 +1558,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -1756,7 +1805,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -2003,7 +2052,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -2250,7 +2299,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -2497,7 +2546,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -2744,7 +2793,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -2871,7 +2920,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -3082,7 +3131,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -3329,7 +3378,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -3576,7 +3625,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -3763,7 +3812,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -4010,7 +4059,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -4257,7 +4306,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -4504,7 +4553,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -4655,7 +4704,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -4734,7 +4783,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -4753,7 +4802,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -4868,7 +4917,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -4935,7 +4984,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -4954,7 +5003,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -4973,7 +5022,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -5052,7 +5101,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -5203,7 +5252,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -5354,7 +5403,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -5457,7 +5506,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -5632,7 +5681,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -5699,7 +5748,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -5802,7 +5851,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -5929,7 +5978,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -6128,7 +6177,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -6195,7 +6244,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -6214,7 +6263,7 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -6281,7 +6330,7 @@
   {
     "key": "2026-11-05",
     "label": "Thu, Nov 5",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-cyber",
@@ -6408,7 +6457,7 @@
   {
     "key": "2026-11-04",
     "label": "Wed, Nov 4",
-    "updatedAt": "2026-12-19T00:12:34.151964+05:30",
+    "updatedAt": "2026-12-19T04:10:33.983715+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-images-2-6",
