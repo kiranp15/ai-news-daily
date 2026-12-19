@@ -2,8 +2,20 @@
   {
     "key": "2026-12-19",
     "label": "Today (Dec 19)",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
+        "title": "Claude’s Free Answer to ChatGPT Skydive Is Here (Here’s How to Set It Up +19 AI Updates)",
+        "url": "https://www.youtube.com/watch?v=OWwjZeZnuOY",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "📘 Free Muse Video 2 playbook (12 prompts + the free Claude skill that makes Muse videos for you): https://stayingahead.com/meta-muse-video-2 This week, everyone wanted to control your computer. ChatGPT got Skydive, Gemini made computer use free on Mac, DeepSeek's free model clicks for you too, and Claude launched a free feature that types and writes for you in almost any app. Plus Meta's Muse Video 2, Gemini Helium, Lyria 4, Muse Glimmer 1.5 running offline, Claude phone widgets, Grok Bot, Canva Dream Lab and more. At the end, the full Claude Quick Write and Voice Mode t...",
+        "publishedAt": "2026-12-19T21:07:16+05:30",
+        "points": null,
+        "relevanceScore": 137
+      },
       {
         "id": "vaibhav-sisinty-yt-yt:video:Bvb1DB_0c-I",
         "title": "Claude Just Turned Google Sheets Into Live Mac & Windows Apps! 🤯",
@@ -39,6 +51,18 @@
         "publishedAt": "2026-12-19T04:34:08+05:30",
         "points": null,
         "relevanceScore": 63
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1059120",
+        "title": "The year AI got better, and the backlash got worse",
+        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democr...",
+        "publishedAt": "2026-12-19T11:26:32+05:30",
+        "points": null,
+        "relevanceScore": 61
       },
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3201329",
@@ -113,6 +137,18 @@
         "relevanceScore": 42
       },
       {
+        "id": "theverge-ai-https://www.theverge.com/?p=1059453",
+        "title": "Of course AI can’t make GTA VI",
+        "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is ca...",
+        "publishedAt": "2026-12-19T06:15:16+05:30",
+        "points": null,
+        "relevanceScore": 35
+      },
+      {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3201166",
         "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
         "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -153,7 +189,7 @@
   {
     "key": "2026-12-18",
     "label": "Yesterday (Dec 18)",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -400,7 +436,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -647,7 +683,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -894,7 +930,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -1141,7 +1177,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -1388,7 +1424,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -1491,7 +1527,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -1654,7 +1690,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -1901,7 +1937,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -2148,7 +2184,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -2395,7 +2431,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -2642,7 +2678,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -2889,7 +2925,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -3016,7 +3052,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -3227,7 +3263,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -3474,7 +3510,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -3721,7 +3757,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -3908,7 +3944,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -4155,7 +4191,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -4402,7 +4438,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -4649,7 +4685,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -4800,7 +4836,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -4879,7 +4915,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -4898,7 +4934,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -5013,7 +5049,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -5080,7 +5116,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -5099,7 +5135,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -5118,7 +5154,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -5197,7 +5233,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -5348,7 +5384,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -5499,7 +5535,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -5602,7 +5638,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -5777,7 +5813,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -5844,7 +5880,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -5947,7 +5983,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -6074,7 +6110,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -6273,7 +6309,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -6340,7 +6376,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -6359,7 +6395,7 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -6426,7 +6462,7 @@
   {
     "key": "2026-11-05",
     "label": "Thu, Nov 5",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
+    "updatedAt": "2026-12-19T23:42:24.090895+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-cyber",
@@ -6547,49 +6583,6 @@
         "publishedAt": "2026-11-05T06:15:15+05:30",
         "points": null,
         "relevanceScore": 58
-      }
-    ]
-  },
-  {
-    "key": "2026-11-04",
-    "label": "Wed, Nov 4",
-    "updatedAt": "2026-12-19T19:26:35.185812+05:30",
-    "articles": [
-      {
-        "id": "openai-news-https://openai.com/index/openai-to-acquire-pierre",
-        "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-        "url": "https://openai.com/index/openai-to-acquire-pierre",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
-        "publishedAt": "2026-11-04T20:00:00+05:30",
-        "points": null,
-        "relevanceScore": 70
-      },
-      {
-        "id": "huggingface-blog-https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-        "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-        "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-        "sourceName": "Hugging Face",
-        "sourceID": "huggingface-blog",
-        "category": "Open Source",
-        "summary": "Open exact source link to read the full update.",
-        "publishedAt": "2026-11-04T23:20:10+05:30",
-        "points": null,
-        "relevanceScore": 44
-      },
-      {
-        "id": "arstechnica-ai-https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist/",
-        "title": "Binance says hackers who stole billions in crypto spent months planning heist",
-        "url": "https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist/",
-        "sourceName": "Ars Technica AI",
-        "sourceID": "arstechnica-ai",
-        "category": "AI Engineering",
-        "summary": "The hackers who stole billions of dollars in cryptocurrency from the Binance exchange spent months working on the theft and used both social engineering and novel malware in the process, the company said Tuesday. The heist, which both the FBI and the TRM Security firm attributed to North Korean actors, initially targeted $6.34 billion in cryptocurrency from Binance wallets. The exchange has since frozen or intercepted $2.85 billion of that sum. Binance said it has set aside funds required to cover the loss and provided this link to a Proof of Reserves page. The $6.34 bil...",
-        "publishedAt": "2026-11-04T21:36:03+05:30",
-        "points": null,
-        "relevanceScore": 34
       }
     ]
   }
