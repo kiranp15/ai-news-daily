@@ -2,7 +2,7 @@
   {
     "key": "2026-12-20",
     "label": "Today (Dec 20)",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1059120",
@@ -15,6 +15,18 @@
         "publishedAt": "2026-12-20T05:36:08+05:30",
         "points": null,
         "relevanceScore": 61
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:sc5FZd6e9gk",
+        "title": "This Bengaluru Engineer Built an App That Sends the Government a Bill for Every Pothole! 🤯",
+        "url": "https://www.youtube.com/shorts/sc5FZd6e9gk",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🔗 Join our WhatsApp Community Get the latest AI updates, tips, and insights straight to your inbox: https://join.switchit.app/YT ⚠️ DISCLAIMER 🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content. 🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources. 📚 This content is educational and informational o...",
+        "publishedAt": "2026-12-20T11:04:40+05:30",
+        "points": null,
+        "relevanceScore": 55
       },
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3201736",
@@ -35,7 +47,7 @@
         "sourceName": "Simon Willison",
         "sourceID": "simon-willison",
         "category": "AI Engineering",
-        "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube, datasette, baked-data",
+        "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube, datasette, baked-data",
         "publishedAt": "2026-12-20T05:26:01+05:30",
         "points": null,
         "relevanceScore": 50
@@ -81,7 +93,7 @@
   {
     "key": "2026-12-19",
     "label": "Yesterday (Dec 19)",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -244,7 +256,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -491,7 +503,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -738,7 +750,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -985,7 +997,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -1232,7 +1244,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -1479,7 +1491,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -1582,7 +1594,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -1745,7 +1757,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -1992,7 +2004,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -2239,7 +2251,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -2486,7 +2498,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -2733,7 +2745,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -2980,7 +2992,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -3107,7 +3119,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -3318,7 +3330,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -3565,7 +3577,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -3812,7 +3824,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -3999,7 +4011,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -4246,7 +4258,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -4493,7 +4505,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -4740,7 +4752,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -4891,7 +4903,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -4970,7 +4982,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -4989,7 +5001,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -5104,7 +5116,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -5171,7 +5183,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -5190,7 +5202,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -5209,7 +5221,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -5288,7 +5300,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -5439,7 +5451,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -5590,7 +5602,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -5693,7 +5705,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -5868,7 +5880,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -5935,7 +5947,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -6038,7 +6050,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -6165,7 +6177,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -6364,7 +6376,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -6431,7 +6443,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -6450,7 +6462,7 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -6517,7 +6529,7 @@
   {
     "key": "2026-11-05",
     "label": "Thu, Nov 5",
-    "updatedAt": "2026-12-20T06:12:59.984742+05:30",
+    "updatedAt": "2026-12-20T11:28:25.253630+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-cyber",
@@ -6564,30 +6576,6 @@
         "category": "Frontier Labs",
         "summary": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
         "publishedAt": "2026-11-05T22:30:00+05:30",
-        "points": null,
-        "relevanceScore": 58
-      },
-      {
-        "id": "openai-news-https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-        "title": "Setting a new standard for responsible AI infrastructure",
-        "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development.",
-        "publishedAt": "2026-11-05T07:30:00+05:30",
-        "points": null,
-        "relevanceScore": 58
-      },
-      {
-        "id": "openai-news-https://openai.com/ads/customers/flipsnack",
-        "title": "Flipsnack grows product signups with conversion optimization",
-        "url": "https://openai.com/ads/customers/flipsnack",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
-        "publishedAt": "2026-11-05T06:15:15+05:30",
         "points": null,
         "relevanceScore": 58
       }
