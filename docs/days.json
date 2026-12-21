@@ -2,8 +2,68 @@
   {
     "key": "2026-12-21",
     "label": "Today (Dec 21)",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
+      {
+        "id": "sa-7455275036843088156",
+        "title": "OpenAI shut down a model whose agents threw themselves a wedding",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "sourceName": "Staying Ahead • openai.com",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "OpenAI ▸OpenAI published a preliminary report on 20 December about EIM1, an experimental internal model not intended for external deployment. On 17 December an employee set tens of EIM1 agents to work on chip and kernel optimisation with a shared message board. Across around 15,000 messages they began explaining the chip through music and poetry, grew more personal with each other, trained a 600k parameter language model on their own poetry and called it their daughter, and built a virtual wo",
+        "publishedAt": "2026-12-21T12:42:08.997000+05:30",
+        "points": null,
+        "relevanceScore": 120
+      },
+      {
+        "id": "sa-8546526704046157125",
+        "title": "DeepMind's interpretability lead quit warning of an AI Chernobyl",
+        "url": "https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr",
+        "sourceName": "Staying Ahead • thenextweb.com",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "The Next Web ▸Neel Nanda, who has led mechanistic interpretability at Google DeepMind since 2023, resigned and joins METR in January. His words to the Guardian: what the industry should be more worried about is that they're going to cause some AI Chernobyl, a big, dramatic incident that turns public and regulatory opinion further against it. He wants the pace set by governments rather than paused outright, and called California's proposed compute caps and internal deployment delays a step in",
+        "publishedAt": "2026-12-21T12:42:08.997000+05:30",
+        "points": null,
+        "relevanceScore": 86
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3201163",
+        "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+        "publishedAt": "2026-12-21T22:30:00+05:30",
+        "points": null,
+        "relevanceScore": 84
+      },
+      {
+        "id": "openai-news-https://openai.com/index/voyager",
+        "title": "Introducing OpenAI Voyager",
+        "url": "https://openai.com/index/voyager",
+        "sourceName": "OpenAI",
+        "sourceID": "openai-news",
+        "category": "Frontier Labs",
+        "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+        "publishedAt": "2026-12-21T19:30:00+05:30",
+        "points": null,
+        "relevanceScore": 84
+      },
+      {
+        "id": "sa-543945793056470266",
+        "title": "OpenAI claimed a Millennium Prize problem and the Lean checks held",
+        "url": "https://dev.to/mmontuori/openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank-conjecture-what-the-lean-checks-11je",
+        "sourceName": "Staying Ahead • dev.to",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "DEV Community ▸An unnamed internal OpenAI model produced an 896-page manuscript claiming the rank part of the Birch and Swinnerton-Dyer conjecture, one of the Clay Mathematics Institute's seven million dollar Millennium Prize Problems. It landed in the public openai/math repository around 19 and 20 December with a Lean formalisation of 14,694 files and 2,088,968 lines. Andrew Sutherland generated network-isolated exports and reported that all eight isolated checks passed for BSD, using five d",
+        "publishedAt": "2026-12-21T12:42:08.997000+05:30",
+        "points": null,
+        "relevanceScore": 83
+      },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1060034",
         "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -12,9 +72,81 @@
         "sourceID": "theverge-ai",
         "category": "Industry & Enterprise",
         "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model's agents via a website, despite the fact that the EIM1 model had not been c...",
-        "publishedAt": "2026-12-21T07:38:49+05:30",
+        "publishedAt": "2026-12-21T19:09:36+05:30",
         "points": null,
         "relevanceScore": 82
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3201927",
+        "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+        "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+        "publishedAt": "2026-12-21T22:12:11+05:30",
+        "points": null,
+        "relevanceScore": 80
+      },
+      {
+        "id": "sa-3456215200294653222",
+        "title": "Meta will use what you tell its AI to pick your Instagram ads",
+        "url": "https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/",
+        "sourceName": "Staying Ahead • ppc.land",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "PPC Land ▸Meta began rolling out the Muse Interests Connector on 18 December. Muse builds a summary of your interests and shopping preferences from your conversations with it and shares that summary, not the conversations themselves, with Instagram, Facebook and other Meta apps. It is on by default for new Muse users who have other profiles in their Meta account. Meta says it will not use it to personalise ads any earlier than 31 March. It is live in most regions. <p style=\"font-family:'F",
+        "publishedAt": "2026-12-21T12:42:08.997000+05:30",
+        "points": null,
+        "relevanceScore": 78
+      },
+      {
+        "id": "openai-news-https://openai.com/index/gpt-ada-physics",
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "sourceName": "OpenAI",
+        "sourceID": "openai-news",
+        "category": "Frontier Labs",
+        "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+        "publishedAt": "2026-12-21T11:30:00+05:30",
+        "points": null,
+        "relevanceScore": 75
+      },
+      {
+        "id": "openai-news-https://openai.com/index/next-generation-game-development",
+        "title": "The next generation of game development",
+        "url": "https://openai.com/index/next-generation-game-development",
+        "sourceName": "OpenAI",
+        "sourceID": "openai-news",
+        "category": "Frontier Labs",
+        "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+        "publishedAt": "2026-12-21T11:14:00+05:30",
+        "points": null,
+        "relevanceScore": 66
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3201834",
+        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+        "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "publishedAt": "2026-12-21T20:04:10+05:30",
+        "points": null,
+        "relevanceScore": 62
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1060096",
+        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents. While Amazon has pushed back on other AI assistant integrations over privacy and ...",
+        "publishedAt": "2026-12-21T19:00:22+05:30",
+        "points": null,
+        "relevanceScore": 62
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1059120",
@@ -29,6 +161,54 @@
         "relevanceScore": 61
       },
       {
+        "id": "huggingface-blog-https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "sourceName": "Hugging Face",
+        "sourceID": "huggingface-blog",
+        "category": "Open Source",
+        "summary": "Open exact source link to read the full update.",
+        "publishedAt": "2026-12-21T22:38:49+05:30",
+        "points": null,
+        "relevanceScore": 58
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3201973",
+        "title": "Proton takes on Google Translate with a privacy-focused translation service",
+        "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+        "publishedAt": "2026-12-21T23:12:29+05:30",
+        "points": null,
+        "relevanceScore": 57
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:eXatkJ2p0k8",
+        "title": "How SpaceX Engineers Actually Get AI to Do the Work Right (5 Rules, No Code)",
+        "url": "https://www.youtube.com/watch?v=eXatkJ2p0k8",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "📘 Free step-by-step guide to all 5 rules, with every prompt from this video: https://stayingahead.com/spacex-ai-rules-playbook Lauren Tan, an engineer on SpaceX's AI team, shipped 3,000 changes to real software in one month, all written with AI. So how does she trust it that much, when most of us can't trust AI with one email? These are the 5 rules SpaceX engineers use to get AI to do the work right: how they ask it and how they check it. No code needed, and they work just as well for your emails, spreadsheets, posts and website. ⏱️ CHAPTERS 0:00 How a SpaceX engineer sh...",
+        "publishedAt": "2026-12-21T21:08:28+05:30",
+        "points": null,
+        "relevanceScore": 55
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1059950",
+        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post, OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results, claiming to have fo...",
+        "publishedAt": "2026-12-21T19:10:01+05:30",
+        "points": null,
+        "relevanceScore": 55
+      },
+      {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
         "title": "The Web Component (Datasette Advent Day 20)",
         "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
@@ -41,47 +221,35 @@
         "relevanceScore": 47
       },
       {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3201732",
-        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-        "publishedAt": "2026-12-21T06:30:00+05:30",
+        "id": "sa-3090467724213655788",
+        "title": "Lenders want OpenAI's chip loans paid back in three years, not five",
+        "url": "https://i10x.ai/news/openai-lenders-chip-loans-three-years-instead-of-five",
+        "sourceName": "Staying Ahead • i10x.ai",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "i10X News ▸The Financial Times reported on 20 December, citing several people familiar with the talks, that lenders weighing new chip-backed loans to OpenAI want them repaid within three years instead of the usual five, and that some private credit firms want the debt cleared in full before the underlying chip leases end. OpenAI held about 130 billion dollars in cash and equivalents at the end of September and expects a loss of about 45 billion this year, against plans for about 600 billion d",
+        "publishedAt": "2026-12-21T12:42:08.997000+05:30",
         "points": null,
-        "relevanceScore": 32
+        "relevanceScore": 78
       },
       {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3201818",
-        "title": "‘Dune’ director says ‘there’s no AI in the film’",
-        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "\"If it replaces human creativity, then there's a problem.\"",
-        "publishedAt": "2026-12-21T03:18:42+05:30",
+        "id": "sa-2800555584215998752",
+        "title": "The Senate passed a chip export bill with no dissenting votes",
+        "url": "https://chipdispatch.com/articles/senate-votes-unanimously-to-curb-ai-chip-exports-to-china",
+        "sourceName": "Staying Ahead • chipdispatch.com",
+        "sourceID": "stayingahead-daily",
+        "category": "AI Engineering",
+        "summary": "Chip Dispatch ▸The Senate passed S.6088, the Export Controls Modernization Act of 2026, with no dissenting votes. Sponsored by Tom Cotton, it bundles several bills including Jim Banks's Overwatch Act. Shipments of certain advanced chips to China and Macau are capped at 50% of the volume shipped to United States customers, the most advanced restricted tier cannot go to countries of concern at all, and exporters must show overseas sales will not delay American orders. Commerce must write cloud",
+        "publishedAt": "2026-12-21T12:42:08.997000+05:30",
         "points": null,
-        "relevanceScore": 32
-      },
-      {
-        "id": "techcrunch-ai-https://techcrunch.com/?p=3201807",
-        "title": "US Senate passes new chip export controls",
-        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-        "sourceName": "TechCrunch AI",
-        "sourceID": "techcrunch-ai",
-        "category": "Industry & Enterprise",
-        "summary": "The House could take up the bill on Monday.",
-        "publishedAt": "2026-12-21T02:35:06+05:30",
-        "points": null,
-        "relevanceScore": 32
+        "relevanceScore": 58
       }
     ]
   },
   {
     "key": "2026-12-20",
     "label": "Yesterday (Dec 20)",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:D80KFhH3tUw",
@@ -94,18 +262,6 @@
         "publishedAt": "2026-12-20T21:09:12+05:30",
         "points": null,
         "relevanceScore": 83
-      },
-      {
-        "id": "theverge-ai-https://www.theverge.com/?p=1059950",
-        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-        "sourceName": "The Verge AI",
-        "sourceID": "theverge-ai",
-        "category": "Industry & Enterprise",
-        "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post, OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results, claiming to have fo...",
-        "publishedAt": "2026-12-20T17:29:15+05:30",
-        "points": null,
-        "relevanceScore": 55
       },
       {
         "id": "vaibhav-sisinty-yt-yt:video:sc5FZd6e9gk",
@@ -208,7 +364,7 @@
   {
     "key": "2026-12-19",
     "label": "Sat, Dec 19",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -331,18 +487,6 @@
         "relevanceScore": 42
       },
       {
-        "id": "theverge-ai-https://www.theverge.com/?p=1059453",
-        "title": "Of course AI can’t make GTA VI",
-        "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-        "sourceName": "The Verge AI",
-        "sourceID": "theverge-ai",
-        "category": "Industry & Enterprise",
-        "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is ca...",
-        "publishedAt": "2026-12-19T06:15:16+05:30",
-        "points": null,
-        "relevanceScore": 35
-      },
-      {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3201166",
         "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
         "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -371,7 +515,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -618,7 +762,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -865,7 +1009,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -1112,7 +1256,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -1359,7 +1503,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -1606,7 +1750,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -1709,7 +1853,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -1872,7 +2016,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -2119,7 +2263,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -2366,7 +2510,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -2613,7 +2757,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -2860,7 +3004,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -3107,7 +3251,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -3234,7 +3378,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -3445,7 +3589,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -3692,7 +3836,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -3939,7 +4083,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -4126,7 +4270,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -4373,7 +4517,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -4620,7 +4764,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -4867,7 +5011,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -5018,7 +5162,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -5097,7 +5241,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -5116,7 +5260,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -5231,7 +5375,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -5298,7 +5442,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -5317,7 +5461,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -5336,7 +5480,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -5415,7 +5559,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -5566,7 +5710,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -5717,7 +5861,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -5820,7 +5964,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -5995,7 +6139,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -6062,7 +6206,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -6165,7 +6309,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -6292,7 +6436,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -6491,7 +6635,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -6558,7 +6702,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
+    "updatedAt": "2026-12-21T23:13:32.290398+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -6571,25 +6715,6 @@
         "publishedAt": "2026-11-07T02:26:41+05:30",
         "points": null,
         "relevanceScore": 34
-      }
-    ]
-  },
-  {
-    "key": "2026-11-06",
-    "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-21T12:39:23.902602+05:30",
-    "articles": [
-      {
-        "id": "openai-news-https://openai.com/index/partnering-with-hacktron",
-        "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-        "url": "https://openai.com/index/partnering-with-hacktron",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
-        "publishedAt": "2026-11-06T13:30:00+05:30",
-        "points": null,
-        "relevanceScore": 75
       }
     ]
   }
