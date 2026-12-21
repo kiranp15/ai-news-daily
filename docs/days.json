@@ -2,8 +2,44 @@
   {
     "key": "2026-12-21",
     "label": "Today (Dec 21)",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1059120",
+        "title": "The year AI got better, and the backlash got worse",
+        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democr...",
+        "publishedAt": "2026-12-21T05:04:02+05:30",
+        "points": null,
+        "relevanceScore": 61
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+        "title": "The Web Component (Datasette Advent Day 20)",
+        "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datase...",
+        "publishedAt": "2026-12-21T04:20:17+05:30",
+        "points": null,
+        "relevanceScore": 47
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3201818",
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "\"If it replaces human creativity, then there's a problem.\"",
+        "publishedAt": "2026-12-21T03:18:42+05:30",
+        "points": null,
+        "relevanceScore": 32
+      },
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3201807",
         "title": "US Senate passes new chip export controls",
@@ -21,7 +57,7 @@
   {
     "key": "2026-12-20",
     "label": "Yesterday (Dec 20)",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:D80KFhH3tUw",
@@ -34,18 +70,6 @@
         "publishedAt": "2026-12-20T21:09:12+05:30",
         "points": null,
         "relevanceScore": 83
-      },
-      {
-        "id": "theverge-ai-https://www.theverge.com/?p=1059120",
-        "title": "The year AI got better, and the backlash got worse",
-        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-        "sourceName": "The Verge AI",
-        "sourceID": "theverge-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democr...",
-        "publishedAt": "2026-12-20T05:36:08+05:30",
-        "points": null,
-        "relevanceScore": 61
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1059950",
@@ -160,7 +184,7 @@
   {
     "key": "2026-12-19",
     "label": "Sat, Dec 19",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -323,7 +347,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -570,7 +594,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -817,7 +841,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -1064,7 +1088,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -1311,7 +1335,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -1558,7 +1582,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -1661,7 +1685,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -1824,7 +1848,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -2071,7 +2095,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -2318,7 +2342,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -2565,7 +2589,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -2812,7 +2836,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -3059,7 +3083,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -3186,7 +3210,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -3397,7 +3421,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -3644,7 +3668,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -3891,7 +3915,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -4078,7 +4102,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -4325,7 +4349,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -4572,7 +4596,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -4819,7 +4843,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -4970,7 +4994,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -5049,7 +5073,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -5068,7 +5092,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -5183,7 +5207,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -5250,7 +5274,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -5269,7 +5293,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -5288,7 +5312,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -5367,7 +5391,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -5518,7 +5542,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -5669,7 +5693,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -5772,7 +5796,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -5947,7 +5971,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -6014,7 +6038,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -6117,7 +6141,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -6244,7 +6268,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -6443,7 +6467,7 @@
   {
     "key": "2026-11-09",
     "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/control-room",
@@ -6510,7 +6534,7 @@
   {
     "key": "2026-11-07",
     "label": "Sat, Nov 7",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
@@ -6529,20 +6553,8 @@
   {
     "key": "2026-11-06",
     "label": "Fri, Nov 6",
-    "updatedAt": "2026-12-21T02:47:45.109573+05:30",
+    "updatedAt": "2026-12-21T06:30:06.902460+05:30",
     "articles": [
-      {
-        "id": "openai-news-https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-        "title": "Measuring how AI agents handle everyday wet-lab science",
-        "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-        "publishedAt": "2026-11-06T05:30:00+05:30",
-        "points": null,
-        "relevanceScore": 91
-      },
       {
         "id": "openai-news-https://openai.com/index/partnering-with-hacktron",
         "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
@@ -6554,30 +6566,6 @@
         "publishedAt": "2026-11-06T13:30:00+05:30",
         "points": null,
         "relevanceScore": 75
-      },
-      {
-        "id": "huggingface-blog-https://huggingface.co/blog/open-asr-leaderboard-liva",
-        "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-        "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-        "sourceName": "Hugging Face",
-        "sourceID": "huggingface-blog",
-        "category": "Open Source",
-        "summary": "Open exact source link to read the full update.",
-        "publishedAt": "2026-11-06T05:30:00+05:30",
-        "points": null,
-        "relevanceScore": 44
-      },
-      {
-        "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
-        "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
-        "url": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
-        "sourceName": "Ars Technica AI",
-        "sourceID": "arstechnica-ai",
-        "category": "AI Engineering",
-        "summary": "Devices running some configurations of Alpine Linux, and possibly other distributions, are affected by a decade-old vulnerability that allows attackers to log into devices with no password. The vulnerability exists in the interaction between OpenSSH, the code library implementing SSH connections, and musl, a lightweight alternative to the libc library that, unlike most other Linux distributions, is used in Alpine. Further, OpenSSH using musl (pronounced muscle) must not use PAM (pluggable authentication modules), a framework that handles user authentication and account-a...",
-        "publishedAt": "2026-11-06T04:39:36+05:30",
-        "points": null,
-        "relevanceScore": 34
       }
     ]
   }
