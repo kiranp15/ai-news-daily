@@ -1,8 +1,14 @@
 [
   {
+    "key": "2026-12-25",
+    "label": "Today (Dec 25)",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
+    "articles": []
+  },
+  {
     "key": "2026-12-24",
-    "label": "Today (Dec 24)",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "label": "Yesterday (Dec 24)",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -17,6 +23,42 @@
         "relevanceScore": 85
       },
       {
+        "id": "vaibhav-sisinty-yt-yt:video:FYKWd9dY79Y",
+        "title": "People Are Using Claude Opus 5.6 for Wild Things Now (25 Real Uses to Try Today)",
+        "url": "https://www.youtube.com/watch?v=FYKWd9dY79Y",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "📘 Free resource doc: all 25 original posts, 10 extra stories and 12 prompts to copy: https://stayingahead.com/insane-opus-stories 💬 Join our free WhatsApp community: https://links.stayingahead.com/YT[CODE] It may have found a nuclear blast hiding in a 58-year-old photo from space. It saw a staged robbery and emailed the police in 4 out of 5 tries, and nobody told it to. And a student typed \"swarm it\" five times, then came back to what could be a lost piece of history. These are 25 of the wildest things people are doing with Claude Opus 5.6, counted down from 25 to 1: fil...",
+        "publishedAt": "2026-12-24T20:38:58+05:30",
+        "points": null,
+        "relevanceScore": 75
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1062640",
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee. \"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report, \"they deliberately modified the so...",
+        "publishedAt": "2026-12-24T16:20:37+05:30",
+        "points": null,
+        "relevanceScore": 74
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3203144",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+        "publishedAt": "2026-12-24T20:30:00+05:30",
+        "points": null,
+        "relevanceScore": 72
+      },
+      {
         "id": "mit-tech-review-ai-https://www.technologyreview.com/?p=1151655",
         "title": "AI is giving people an extreme case of future shock",
         "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -27,6 +69,18 @@
         "publishedAt": "2026-12-24T15:30:00+05:30",
         "points": null,
         "relevanceScore": 62
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1062683",
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is...",
+        "publishedAt": "2026-12-24T18:38:03+05:30",
+        "points": null,
+        "relevanceScore": 55
       },
       {
         "id": "vaibhav-sisinty-yt-yt:video:WRQYrg4zuJs",
@@ -51,6 +105,18 @@
         "publishedAt": "2026-12-24T11:24:53+05:30",
         "points": null,
         "relevanceScore": 55
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1062692",
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review, calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitio...",
+        "publishedAt": "2026-12-24T21:43:17+05:30",
+        "points": null,
+        "relevanceScore": 50
       },
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/23/datasette-edit/",
@@ -87,13 +153,25 @@
         "publishedAt": "2026-12-24T04:43:56+05:30",
         "points": null,
         "relevanceScore": 35
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3203041",
+        "title": "Why tech made us feel insane this year",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+        "publishedAt": "2026-12-24T21:31:28+05:30",
+        "points": null,
+        "relevanceScore": 32
       }
     ]
   },
   {
     "key": "2026-12-23",
-    "label": "Yesterday (Dec 23)",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "label": "Wed, Dec 23",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:dBz4wBl6lGc",
@@ -340,7 +418,7 @@
   {
     "key": "2026-12-22",
     "label": "Tue, Dec 22",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:37n60kgA6U4",
@@ -587,7 +665,7 @@
   {
     "key": "2026-12-21",
     "label": "Mon, Dec 21",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-7455275036843088156",
@@ -834,7 +912,7 @@
   {
     "key": "2026-12-20",
     "label": "Sun, Dec 20",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:D80KFhH3tUw",
@@ -949,7 +1027,7 @@
   {
     "key": "2026-12-19",
     "label": "Sat, Dec 19",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -1100,7 +1178,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -1347,7 +1425,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -1594,7 +1672,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -1841,7 +1919,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -2088,7 +2166,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -2335,7 +2413,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -2438,7 +2516,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -2601,7 +2679,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -2848,7 +2926,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -3095,7 +3173,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -3342,7 +3420,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -3589,7 +3667,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -3836,7 +3914,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -3963,7 +4041,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -4174,7 +4252,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -4421,7 +4499,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -4668,7 +4746,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -4855,7 +4933,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -5102,7 +5180,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -5349,7 +5427,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -5596,7 +5674,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -5747,7 +5825,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -5826,7 +5904,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -5845,7 +5923,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -5960,7 +6038,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -6027,7 +6105,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -6046,7 +6124,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -6065,7 +6143,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -6144,7 +6222,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -6295,7 +6373,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -6446,7 +6524,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -6549,7 +6627,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -6724,7 +6802,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -6791,7 +6869,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -6894,7 +6972,7 @@
   {
     "key": "2026-11-11",
     "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
@@ -7021,7 +7099,7 @@
   {
     "key": "2026-11-10",
     "label": "Tue, Nov 10",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
+    "updatedAt": "2026-12-25T00:00:34.996163+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
@@ -7214,37 +7292,6 @@
         "publishedAt": "2026-11-10T14:30:00+05:30",
         "points": null,
         "relevanceScore": 58
-      }
-    ]
-  },
-  {
-    "key": "2026-11-09",
-    "label": "Mon, Nov 9",
-    "updatedAt": "2026-12-24T16:45:27.104214+05:30",
-    "articles": [
-      {
-        "id": "openai-news-https://openai.com/index/control-room",
-        "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-        "url": "https://openai.com/index/control-room",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
-        "publishedAt": "2026-11-09T18:30:00+05:30",
-        "points": null,
-        "relevanceScore": 77
-      },
-      {
-        "id": "huggingface-blog-https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-        "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-        "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-        "sourceName": "Hugging Face",
-        "sourceID": "huggingface-blog",
-        "category": "Open Source",
-        "summary": "Open exact source link to read the full update.",
-        "publishedAt": "2026-11-09T18:04:29+05:30",
-        "points": null,
-        "relevanceScore": 44
       }
     ]
   }
