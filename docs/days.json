@@ -1,8 +1,27 @@
 [
   {
+    "key": "2026-12-27",
+    "label": "Today (Dec 27)",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
+    "articles": [
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3203707",
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "publishedAt": "2026-12-27T03:00:32+05:30",
+        "points": null,
+        "relevanceScore": 32
+      }
+    ]
+  },
+  {
     "key": "2026-12-26",
-    "label": "Today (Dec 26)",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "label": "Yesterday (Dec 26)",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:TtfGVGKjyyg",
@@ -63,13 +82,25 @@
         "publishedAt": "2026-12-26T04:55:29+05:30",
         "points": null,
         "relevanceScore": 37
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3203703",
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "publishedAt": "2026-12-26T23:55:12+05:30",
+        "points": null,
+        "relevanceScore": 32
       }
     ]
   },
   {
     "key": "2026-12-25",
-    "label": "Yesterday (Dec 25)",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "label": "Fri, Dec 25",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203542",
@@ -160,7 +191,7 @@
   {
     "key": "2026-12-24",
     "label": "Thu, Dec 24",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -323,7 +354,7 @@
   {
     "key": "2026-12-23",
     "label": "Wed, Dec 23",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:dBz4wBl6lGc",
@@ -570,7 +601,7 @@
   {
     "key": "2026-12-22",
     "label": "Tue, Dec 22",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:37n60kgA6U4",
@@ -817,7 +848,7 @@
   {
     "key": "2026-12-21",
     "label": "Mon, Dec 21",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-7455275036843088156",
@@ -1064,7 +1095,7 @@
   {
     "key": "2026-12-20",
     "label": "Sun, Dec 20",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:D80KFhH3tUw",
@@ -1179,7 +1210,7 @@
   {
     "key": "2026-12-19",
     "label": "Sat, Dec 19",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -1330,7 +1361,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -1577,7 +1608,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -1824,7 +1855,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -2071,7 +2102,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -2318,7 +2349,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -2565,7 +2596,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -2668,7 +2699,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -2831,7 +2862,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -3078,7 +3109,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -3325,7 +3356,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -3572,7 +3603,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -3819,7 +3850,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -4066,7 +4097,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -4193,7 +4224,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -4404,7 +4435,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -4651,7 +4682,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -4898,7 +4929,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -5085,7 +5116,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -5332,7 +5363,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -5579,7 +5610,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -5826,7 +5857,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -5977,7 +6008,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -6056,7 +6087,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -6075,7 +6106,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -6190,7 +6221,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -6257,7 +6288,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -6276,7 +6307,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -6295,7 +6326,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -6374,7 +6405,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -6525,7 +6556,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -6676,7 +6707,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -6779,7 +6810,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -6954,7 +6985,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -7021,7 +7052,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
+    "updatedAt": "2026-12-27T03:09:12.632135+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -7118,25 +7149,6 @@
         "publishedAt": "2026-11-12T05:30:00+05:30",
         "points": null,
         "relevanceScore": 50
-      }
-    ]
-  },
-  {
-    "key": "2026-11-11",
-    "label": "Wed, Nov 11",
-    "updatedAt": "2026-12-26T23:27:22.918529+05:30",
-    "articles": [
-      {
-        "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-        "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-        "sourceName": "Google AI Blog",
-        "sourceID": "google-ai-blog",
-        "category": "Frontier Labs",
-        "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
-        "publishedAt": "2026-11-11T23:30:00+05:30",
-        "points": null,
-        "relevanceScore": 98
       }
     ]
   }
