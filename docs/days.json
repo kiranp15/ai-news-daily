@@ -2,8 +2,20 @@
   {
     "key": "2026-12-27",
     "label": "Today (Dec 27)",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:t8ScbZtHnZ4",
+        "title": "Google Antigravity Just Became a Whole New App Again (13 New Features You Need to See)",
+        "url": "https://www.youtube.com/watch?v=t8ScbZtHnZ4",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🎓 FREE live workshop by Outskill, build your first AI agent: https://applications.outskill.com/1426/25632 📘 Free beginner to pro Antigravity playbook, with 42 prompts to copy: https://stayingahead.com/antigravity-beginner-to-pro-playbook Google Antigravity is now on your phone. You tell it what you want, and AI agents build it, test it and fix it, even with your laptop shut. The phone app, the new Gemini Helium model and remote agents all work on the free plan. This video goes through the 13 biggest new features in 5 levels, from beginner to pro. You'll see a cricket sco...",
+        "publishedAt": "2026-12-27T17:00:09+05:30",
+        "points": null,
+        "relevanceScore": 98
+      },
       {
         "id": "vaibhav-sisinty-yt-yt:video:yarv85T58oU",
         "title": "This Indian Dev Built \"TrainRadar\" in ONE Night Using GPT-6.3 Astra! 👀",
@@ -15,6 +27,42 @@
         "publishedAt": "2026-12-27T09:46:04+05:30",
         "points": null,
         "relevanceScore": 75
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/27/hn-51072289/",
+        "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+        "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I...",
+        "publishedAt": "2026-12-27T15:35:56+05:30",
+        "points": null,
+        "relevanceScore": 57
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/27/git-repos-static/",
+        "title": "Publishing Git repos with a static site generator",
+        "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \"dumb protocol\", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git, open-source",
+        "publishedAt": "2026-12-27T17:55:25+05:30",
+        "points": null,
+        "relevanceScore": 47
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+        "title": "Endings and Beginnings",
+        "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it a...",
+        "publishedAt": "2026-12-27T17:24:04+05:30",
+        "points": null,
+        "relevanceScore": 47
       },
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203707",
@@ -33,7 +81,7 @@
   {
     "key": "2026-12-26",
     "label": "Yesterday (Dec 26)",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:TtfGVGKjyyg",
@@ -112,7 +160,7 @@
   {
     "key": "2026-12-25",
     "label": "Fri, Dec 25",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203542",
@@ -203,7 +251,7 @@
   {
     "key": "2026-12-24",
     "label": "Thu, Dec 24",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -366,7 +414,7 @@
   {
     "key": "2026-12-23",
     "label": "Wed, Dec 23",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:dBz4wBl6lGc",
@@ -613,7 +661,7 @@
   {
     "key": "2026-12-22",
     "label": "Tue, Dec 22",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:37n60kgA6U4",
@@ -860,7 +908,7 @@
   {
     "key": "2026-12-21",
     "label": "Mon, Dec 21",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-7455275036843088156",
@@ -1107,7 +1155,7 @@
   {
     "key": "2026-12-20",
     "label": "Sun, Dec 20",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:D80KFhH3tUw",
@@ -1222,7 +1270,7 @@
   {
     "key": "2026-12-19",
     "label": "Sat, Dec 19",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -1373,7 +1421,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -1620,7 +1668,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -1867,7 +1915,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -2114,7 +2162,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -2361,7 +2409,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -2608,7 +2656,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -2711,7 +2759,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -2874,7 +2922,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -3121,7 +3169,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -3368,7 +3416,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -3615,7 +3663,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -3862,7 +3910,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -4109,7 +4157,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -4236,7 +4284,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -4447,7 +4495,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -4694,7 +4742,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -4941,7 +4989,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -5128,7 +5176,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -5375,7 +5423,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -5622,7 +5670,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -5869,7 +5917,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -6020,7 +6068,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -6099,7 +6147,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -6118,7 +6166,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -6233,7 +6281,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -6300,7 +6348,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -6319,7 +6367,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -6338,7 +6386,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -6417,7 +6465,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -6568,7 +6616,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -6719,7 +6767,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -6822,7 +6870,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -6997,7 +7045,7 @@
   {
     "key": "2026-11-13",
     "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
@@ -7064,7 +7112,7 @@
   {
     "key": "2026-11-12",
     "label": "Thu, Nov 12",
-    "updatedAt": "2026-12-27T13:59:39.347980+05:30",
+    "updatedAt": "2026-12-27T21:27:24.474435+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
@@ -7089,30 +7137,6 @@
         "publishedAt": "2026-11-12T23:30:50+05:30",
         "points": null,
         "relevanceScore": 82
-      },
-      {
-        "id": "openai-news-https://openai.com/business/customer-stories/gondola",
-        "title": "Gondola doubles revenue as its team builds more with Codex",
-        "url": "https://openai.com/business/customer-stories/gondola",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
-        "publishedAt": "2026-11-12T17:30:00+05:30",
-        "points": null,
-        "relevanceScore": 58
-      },
-      {
-        "id": "openai-news-https://openai.com/business/customer-stories/holidays-extras-codex",
-        "title": "Holiday Extras is rethinking what it can build with Codex",
-        "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-        "publishedAt": "2026-11-12T15:00:00+05:30",
-        "points": null,
-        "relevanceScore": 50
       }
     ]
   }
