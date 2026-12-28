@@ -1,9 +1,27 @@
 [
   {
+    "key": "2026-12-29",
+    "label": "Today (Dec 29)",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
+    "articles": []
+  },
+  {
     "key": "2026-12-28",
-    "label": "Today (Dec 28)",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "label": "Yesterday (Dec 28)",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:FtBzXA_hlQA",
+        "title": "People Are Using AI to Get Paid in Wild Ways Now (25 Real Stories)",
+        "url": "https://www.youtube.com/watch?v=FtBzXA_hlQA",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "📘 Free PDF: all 25 stories + 21 prompts for your own bills and refunds: https://stayingahead.com/ai-money-stories Claude helped someone get back 5 bitcoin after 11 years locked out. Gemini named the painter of a thrift shop find that sold for £189,200. ChatGPT helped a family sell their house, and a $195,628 hospital bill was settled at about $32,500. 25 real stories of people using AI to earn money, get it back or cut a bill, plus a few where the AI got it badly wrong. A stamp on each story shows if there's outside proof or only the person's word. ⏱️ CHAPTERS 0:01 25. F...",
+        "publishedAt": "2026-12-28T19:55:16+05:30",
+        "points": null,
+        "relevanceScore": 79
+      },
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203724",
         "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -15,6 +33,66 @@
         "publishedAt": "2026-12-28T01:02:22+05:30",
         "points": null,
         "relevanceScore": 77
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:PjGPjNDdrwA",
+        "title": "Claude Code Found 14,219 Secret Photos? The Truth Behind the Viral Panic! 🤯",
+        "url": "https://www.youtube.com/shorts/PjGPjNDdrwA",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🔗 Join our WhatsApp Community Get the latest AI updates, tips, and insights straight to your inbox: https://join.switchit.app/YT ⚠️ DISCLAIMER 🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content. 🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources. 📚 This content is educational and informational o...",
+        "publishedAt": "2026-12-28T10:51:50+05:30",
+        "points": null,
+        "relevanceScore": 75
+      },
+      {
+        "id": "google-ai-blog-https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "title": "6 ways to stick to your 2027 resolutions with Search",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "sourceName": "Google AI Blog",
+        "sourceID": "google-ai-blog",
+        "category": "Frontier Labs",
+        "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+        "publishedAt": "2026-12-28T21:30:00+05:30",
+        "points": null,
+        "relevanceScore": 53
+      },
+      {
+        "id": "arstechnica-ai-https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "title": "2026 was the year that AI changed security forever",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "sourceName": "Ars Technica AI",
+        "sourceID": "arstechnica-ai",
+        "category": "AI Engineering",
+        "summary": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack. Muse: The poster child for AI insecurity Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only...",
+        "publishedAt": "2026-12-28T18:30:38+05:30",
+        "points": null,
+        "relevanceScore": 47
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1062169",
+        "title": "I’m ready to hand my inbox over to AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near when we don't have to engage with an email platform directly. It can't come soon enough. This summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They w...",
+        "publishedAt": "2026-12-28T22:03:04+05:30",
+        "points": null,
+        "relevanceScore": 40
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1062867",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang's affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of N...",
+        "publishedAt": "2026-12-28T20:43:10+05:30",
+        "points": null,
+        "relevanceScore": 38
       },
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203733",
@@ -32,8 +110,8 @@
   },
   {
     "key": "2026-12-27",
-    "label": "Yesterday (Dec 27)",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "label": "Sun, Dec 27",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:t8ScbZtHnZ4",
@@ -136,7 +214,7 @@
   {
     "key": "2026-12-26",
     "label": "Sat, Dec 26",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:TtfGVGKjyyg",
@@ -215,7 +293,7 @@
   {
     "key": "2026-12-25",
     "label": "Fri, Dec 25",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203542",
@@ -306,7 +384,7 @@
   {
     "key": "2026-12-24",
     "label": "Thu, Dec 24",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -469,7 +547,7 @@
   {
     "key": "2026-12-23",
     "label": "Wed, Dec 23",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:dBz4wBl6lGc",
@@ -716,7 +794,7 @@
   {
     "key": "2026-12-22",
     "label": "Tue, Dec 22",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:37n60kgA6U4",
@@ -963,7 +1041,7 @@
   {
     "key": "2026-12-21",
     "label": "Mon, Dec 21",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-7455275036843088156",
@@ -1210,7 +1288,7 @@
   {
     "key": "2026-12-20",
     "label": "Sun, Dec 20",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:D80KFhH3tUw",
@@ -1325,7 +1403,7 @@
   {
     "key": "2026-12-19",
     "label": "Sat, Dec 19",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -1476,7 +1554,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -1723,7 +1801,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -1970,7 +2048,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -2217,7 +2295,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -2464,7 +2542,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -2711,7 +2789,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -2814,7 +2892,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -2977,7 +3055,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -3224,7 +3302,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -3471,7 +3549,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -3718,7 +3796,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -3965,7 +4043,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -4212,7 +4290,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -4339,7 +4417,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -4550,7 +4628,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -4797,7 +4875,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -5044,7 +5122,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -5231,7 +5309,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -5478,7 +5556,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -5725,7 +5803,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -5972,7 +6050,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -6123,7 +6201,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -6202,7 +6280,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -6221,7 +6299,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -6336,7 +6414,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -6403,7 +6481,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -6422,7 +6500,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -6441,7 +6519,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -6520,7 +6598,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -6671,7 +6749,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -6822,7 +6900,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -6925,7 +7003,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
+    "updatedAt": "2026-12-29T00:16:54.960889+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
@@ -7094,49 +7172,6 @@
         "publishedAt": "2026-11-16T22:30:00+05:30",
         "points": null,
         "relevanceScore": 50
-      }
-    ]
-  },
-  {
-    "key": "2026-11-13",
-    "label": "Fri, Nov 13",
-    "updatedAt": "2026-12-28T13:23:03.242579+05:30",
-    "articles": [
-      {
-        "id": "openai-news-https://openai.com/index/introducing-chatgpt-wallet",
-        "title": "Introducing ChatGPT Wallet",
-        "url": "https://openai.com/index/introducing-chatgpt-wallet",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-        "publishedAt": "2026-11-13T20:30:00+05:30",
-        "points": null,
-        "relevanceScore": 94
-      },
-      {
-        "id": "openai-news-https://openai.com/business/customer-stories/shield",
-        "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-        "url": "https://openai.com/business/customer-stories/shield",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-        "publishedAt": "2026-11-13T13:30:00+05:30",
-        "points": null,
-        "relevanceScore": 80
-      },
-      {
-        "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-        "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
-        "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-        "sourceName": "Ars Technica AI",
-        "sourceID": "arstechnica-ai",
-        "category": "AI Engineering",
-        "summary": "Nightmare Eclipse, the pseudonym of a researcher with an ongoing, very public beef with Microsoft, has dropped yet another Windows zero-day. On Tuesday, Nightmare Eclipse disclosed SignDrop, a vulnerability that gives local users full System rights on some versions of Windows. The vulnerability resides in the Common Log File System, which Microsoft describes as a “general-purpose logging service used by software clients running in user-mode or kernel-mode.” By forcing a privileged process such as Windows Defender to open a crafted CLFS container, an attacker with ordinar...",
-        "publishedAt": "2026-11-13T21:56:32+05:30",
-        "points": null,
-        "relevanceScore": 34
       }
     ]
   }
