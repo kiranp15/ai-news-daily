@@ -2,13 +2,74 @@
   {
     "key": "2026-12-30",
     "label": "Today (Dec 30)",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
-    "articles": []
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
+    "articles": [
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+        "title": "Datasette video advent calendar retrospective",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in min...",
+        "publishedAt": "2026-12-30T01:54:35+05:30",
+        "points": null,
+        "relevanceScore": 62
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3203884",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "publishedAt": "2026-12-30T05:32:26+05:30",
+        "points": null,
+        "relevanceScore": 52
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1063402",
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\" The quotes have a d...",
+        "publishedAt": "2026-12-30T04:32:50+05:30",
+        "points": null,
+        "relevanceScore": 50
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3203609",
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "publishedAt": "2026-12-30T04:53:56+05:30",
+        "points": null,
+        "relevanceScore": 37
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3202350",
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "publishedAt": "2026-12-30T01:45:00+05:30",
+        "points": null,
+        "relevanceScore": 32
+      }
+    ]
   },
   {
     "key": "2026-12-29",
     "label": "Yesterday (Dec 29)",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1063167",
@@ -147,7 +208,7 @@
   {
     "key": "2026-12-28",
     "label": "Mon, Dec 28",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:FtBzXA_hlQA",
@@ -250,7 +311,7 @@
   {
     "key": "2026-12-27",
     "label": "Sun, Dec 27",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:t8ScbZtHnZ4",
@@ -353,7 +414,7 @@
   {
     "key": "2026-12-26",
     "label": "Sat, Dec 26",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:TtfGVGKjyyg",
@@ -432,7 +493,7 @@
   {
     "key": "2026-12-25",
     "label": "Fri, Dec 25",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203542",
@@ -523,7 +584,7 @@
   {
     "key": "2026-12-24",
     "label": "Thu, Dec 24",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -686,7 +747,7 @@
   {
     "key": "2026-12-23",
     "label": "Wed, Dec 23",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:dBz4wBl6lGc",
@@ -933,7 +994,7 @@
   {
     "key": "2026-12-22",
     "label": "Tue, Dec 22",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:37n60kgA6U4",
@@ -1180,7 +1241,7 @@
   {
     "key": "2026-12-21",
     "label": "Mon, Dec 21",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-7455275036843088156",
@@ -1427,7 +1488,7 @@
   {
     "key": "2026-12-20",
     "label": "Sun, Dec 20",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:D80KFhH3tUw",
@@ -1542,7 +1603,7 @@
   {
     "key": "2026-12-19",
     "label": "Sat, Dec 19",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -1693,7 +1754,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -1940,7 +2001,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -2187,7 +2248,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -2434,7 +2495,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -2681,7 +2742,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -2928,7 +2989,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -3031,7 +3092,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -3194,7 +3255,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -3441,7 +3502,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -3688,7 +3749,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -3935,7 +3996,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -4182,7 +4243,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -4429,7 +4490,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -4556,7 +4617,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -4767,7 +4828,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -5014,7 +5075,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -5261,7 +5322,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -5448,7 +5509,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -5695,7 +5756,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -5942,7 +6003,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -6189,7 +6250,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -6340,7 +6401,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -6419,7 +6480,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -6438,7 +6499,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -6553,7 +6614,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -6620,7 +6681,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -6639,7 +6700,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -6658,7 +6719,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -6737,7 +6798,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -6888,7 +6949,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -7039,7 +7100,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -7142,7 +7203,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-30T00:09:26.421682+05:30",
+    "updatedAt": "2026-12-30T05:46:06.825228+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
