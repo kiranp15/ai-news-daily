@@ -1,8 +1,14 @@
 [
   {
+    "key": "2026-12-31",
+    "label": "Today (Dec 31)",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
+    "articles": []
+  },
+  {
     "key": "2026-12-30",
-    "label": "Today (Dec 30)",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "label": "Yesterday (Dec 30)",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1063534",
@@ -18,7 +24,7 @@
       },
       {
         "id": "vaibhav-sisinty-yt-yt:video:PTm9ll8-uTY",
-        "title": "Learn Claude for 2027 in Under 25 Minutes (35 Features)",
+        "title": "Claude Is Completely Different Now (35 Features You Need to Know)",
         "url": "https://www.youtube.com/watch?v=PTm9ll8-uTY",
         "sourceName": "Vaibhav Sisinty",
         "sourceID": "vaibhav-sisinty-yt",
@@ -39,6 +45,18 @@
         "publishedAt": "2026-12-30T18:14:22+05:30",
         "points": null,
         "relevanceScore": 68
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1058674",
+        "title": "Claude’s office suite is a logical step toward workplace slopification",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace. The AI office looks innocent enough. On Claude's library tab, you'll ...",
+        "publishedAt": "2026-12-30T21:37:27+05:30",
+        "points": null,
+        "relevanceScore": 66
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1063485",
@@ -63,6 +81,18 @@
         "publishedAt": "2026-12-30T01:54:35+05:30",
         "points": null,
         "relevanceScore": 62
+      },
+      {
+        "id": "techcrunch-ai-https://techcrunch.com/?p=3134048",
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "sourceName": "TechCrunch AI",
+        "sourceID": "techcrunch-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "publishedAt": "2026-12-30T20:57:00+05:30",
+        "points": null,
+        "relevanceScore": 60
       },
       {
         "id": "vaibhav-sisinty-yt-yt:video:bquCIT3G3tk",
@@ -152,8 +182,8 @@
   },
   {
     "key": "2026-12-29",
-    "label": "Yesterday (Dec 29)",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "label": "Tue, Dec 29",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1063167",
@@ -304,7 +334,7 @@
   {
     "key": "2026-12-28",
     "label": "Mon, Dec 28",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:FtBzXA_hlQA",
@@ -407,7 +437,7 @@
   {
     "key": "2026-12-27",
     "label": "Sun, Dec 27",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:t8ScbZtHnZ4",
@@ -510,7 +540,7 @@
   {
     "key": "2026-12-26",
     "label": "Sat, Dec 26",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:TtfGVGKjyyg",
@@ -589,7 +619,7 @@
   {
     "key": "2026-12-25",
     "label": "Fri, Dec 25",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203542",
@@ -680,7 +710,7 @@
   {
     "key": "2026-12-24",
     "label": "Thu, Dec 24",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -855,7 +885,7 @@
   {
     "key": "2026-12-23",
     "label": "Wed, Dec 23",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:dBz4wBl6lGc",
@@ -928,18 +958,6 @@
         "publishedAt": "2026-12-23T05:30:00+05:30",
         "points": null,
         "relevanceScore": 68
-      },
-      {
-        "id": "theverge-ai-https://www.theverge.com/?p=1058674",
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-        "sourceName": "The Verge AI",
-        "sourceID": "theverge-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace. The AI office looks innocent enough. On Claude's library tab, you'll ...",
-        "publishedAt": "2026-12-23T22:58:42+05:30",
-        "points": null,
-        "relevanceScore": 66
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1062107",
@@ -1026,6 +1044,18 @@
         "relevanceScore": 50
       },
       {
+        "id": "theverge-ai-https://www.theverge.com/?p=1061155",
+        "title": "Meta is glasslighting me on smart glasses privacy",
+        "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "This probably isn’t what Meta meant by facial blurring. Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before it's sent to the company's servers, significantly limiting the amount of personal data Meta can collect. This was strange because I've been closely covering Meta's AI glasses for years,...",
+        "publishedAt": "2026-12-23T03:36:34+05:30",
+        "points": null,
+        "relevanceScore": 50
+      },
+      {
         "id": "mit-tech-review-ai-https://www.technologyreview.com/?p=1154786",
         "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
         "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
@@ -1086,23 +1116,23 @@
         "relevanceScore": 32
       },
       {
-        "id": "theverge-ai-https://www.theverge.com/?p=1061155",
-        "title": "Meta is glasslighting me on smart glasses privacy",
-        "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-        "sourceName": "The Verge AI",
-        "sourceID": "theverge-ai",
-        "category": "Industry & Enterprise",
-        "summary": "This probably isn’t what Meta meant by facial blurring. Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before it's sent to the company's servers, significantly limiting the amount of personal data Meta can collect. This was strange because I've been closely covering Meta's AI glasses for years,...",
-        "publishedAt": "2026-12-23T03:36:34+05:30",
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+        "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+        "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube, data...",
+        "publishedAt": "2026-12-23T05:28:27+05:30",
         "points": null,
-        "relevanceScore": 50
+        "relevanceScore": 42
       }
     ]
   },
   {
     "key": "2026-12-22",
     "label": "Tue, Dec 22",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:37n60kgA6U4",
@@ -1349,7 +1379,7 @@
   {
     "key": "2026-12-21",
     "label": "Mon, Dec 21",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-7455275036843088156",
@@ -1596,7 +1626,7 @@
   {
     "key": "2026-12-20",
     "label": "Sun, Dec 20",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:D80KFhH3tUw",
@@ -1711,7 +1741,7 @@
   {
     "key": "2026-12-19",
     "label": "Sat, Dec 19",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -1862,7 +1892,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -2109,7 +2139,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -2356,7 +2386,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -2603,7 +2633,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -2850,7 +2880,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -3097,7 +3127,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -3200,7 +3230,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -3363,7 +3393,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -3610,7 +3640,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -3857,7 +3887,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -4104,7 +4134,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -4351,7 +4381,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -4598,7 +4628,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -4725,7 +4755,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -4936,7 +4966,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -5183,7 +5213,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -5430,7 +5460,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -5617,7 +5647,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -5864,7 +5894,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -6111,7 +6141,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -6358,7 +6388,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -6509,7 +6539,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -6588,7 +6618,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -6607,7 +6637,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -6722,7 +6752,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -6789,7 +6819,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -6808,7 +6838,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -6827,7 +6857,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -6906,7 +6936,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -7057,7 +7087,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -7208,7 +7238,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -7311,7 +7341,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
+    "updatedAt": "2026-12-31T03:25:20.303028+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
