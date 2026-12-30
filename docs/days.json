@@ -2,8 +2,56 @@
   {
     "key": "2026-12-30",
     "label": "Today (Dec 30)",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1063534",
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerica...",
+        "publishedAt": "2026-12-30T19:58:47+05:30",
+        "points": null,
+        "relevanceScore": 85
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:PTm9ll8-uTY",
+        "title": "Learn Claude for 2027 in Under 25 Minutes (35 Features)",
+        "url": "https://www.youtube.com/watch?v=PTm9ll8-uTY",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🎓 FREE Claude workshop by Outskill, no coding needed: https://applications.outskill.com/1426/25928 📘 Free Claude 2027 playbook, with 27 prompts to copy: https://stayingahead.com/claude-2027-playbook Learn Claude for 2027: 35 features in three levels, from beginner to pro. The first 12 work on the free plan, and six of the 35 only came out in December 2026. You'll see Claude map the wires behind a TV, compare six health policies, settle an auto fare in two languages and design a spare part. And Claude Duet spots a passport that's about to expire. 📋 ALL 35 FEATURES, AND WH...",
+        "publishedAt": "2026-12-30T20:14:28+05:30",
+        "points": null,
+        "relevanceScore": 80
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2026/Dec/30/helen-toner/",
+        "title": "Quoting Helen Toner",
+        "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner, responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics, gemini, google, generative-ai, ai, llms",
+        "publishedAt": "2026-12-30T18:14:22+05:30",
+        "points": null,
+        "relevanceScore": 68
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1063485",
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year, which recommended online content and compiled information around daily weather and your calendar events. While Google withdrew Daily Hub to \"e...",
+        "publishedAt": "2026-12-30T16:30:48+05:30",
+        "points": null,
+        "relevanceScore": 64
+      },
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
         "title": "Datasette video advent calendar retrospective",
@@ -15,6 +63,18 @@
         "publishedAt": "2026-12-30T01:54:35+05:30",
         "points": null,
         "relevanceScore": 62
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:bquCIT3G3tk",
+        "title": "This 19-Year-Old Built a Computer With NO Screen! (It Looks Like a Desk Lamp) 🤯",
+        "url": "https://www.youtube.com/shorts/bquCIT3G3tk",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🔗 Join our WhatsApp Community Get the latest AI updates, tips, and insights straight to your inbox: https://join.switchit.app/YT ⚠️ DISCLAIMER 🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content. 🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources. 📚 This content is educational and informational o...",
+        "publishedAt": "2026-12-30T11:28:31+05:30",
+        "points": null,
+        "relevanceScore": 55
       },
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/30/jarvis/",
@@ -93,7 +153,7 @@
   {
     "key": "2026-12-29",
     "label": "Yesterday (Dec 29)",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1063167",
@@ -142,6 +202,18 @@
         "publishedAt": "2026-12-29T20:28:52+05:30",
         "points": null,
         "relevanceScore": 63
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1063028",
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry: Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, a...",
+        "publishedAt": "2026-12-29T01:29:20+05:30",
+        "points": null,
+        "relevanceScore": 55
       },
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
@@ -232,7 +304,7 @@
   {
     "key": "2026-12-28",
     "label": "Mon, Dec 28",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:FtBzXA_hlQA",
@@ -335,7 +407,7 @@
   {
     "key": "2026-12-27",
     "label": "Sun, Dec 27",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:t8ScbZtHnZ4",
@@ -438,7 +510,7 @@
   {
     "key": "2026-12-26",
     "label": "Sat, Dec 26",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:TtfGVGKjyyg",
@@ -517,7 +589,7 @@
   {
     "key": "2026-12-25",
     "label": "Fri, Dec 25",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203542",
@@ -608,7 +680,7 @@
   {
     "key": "2026-12-24",
     "label": "Thu, Dec 24",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -731,6 +803,18 @@
         "relevanceScore": 47
       },
       {
+        "id": "theverge-ai-https://www.theverge.com/?p=1061417",
+        "title": "The year AI hacked it all",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model that found vulnerabilities in \"every major operating system and web browser,\" only to see it fall into the hands of unauthorized users, then - a couple of months later - get brief...",
+        "publishedAt": "2026-12-24T00:39:02+05:30",
+        "points": null,
+        "relevanceScore": 43
+      },
+      {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203388",
         "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
         "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -743,18 +827,6 @@
         "relevanceScore": 37
       },
       {
-        "id": "theverge-ai-https://www.theverge.com/?p=1055139",
-        "title": "No human in the loop",
-        "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-        "sourceName": "The Verge AI",
-        "sourceID": "theverge-ai",
-        "category": "Industry & Enterprise",
-        "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by any conventional definition, as tuition typically runs between $40,000 and $75,000 annually. You arrive at your local \"campus\" in the morning, sit down with your laptop, and open up Timeback, a software platform that will supposedly \"2x\" your le...",
-        "publishedAt": "2026-12-24T04:43:56+05:30",
-        "points": null,
-        "relevanceScore": 35
-      },
-      {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203041",
         "title": "Why tech made us feel insane this year",
         "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -765,13 +837,25 @@
         "publishedAt": "2026-12-24T21:31:28+05:30",
         "points": null,
         "relevanceScore": 32
+      },
+      {
+        "id": "theverge-ai-https://www.theverge.com/?p=1055139",
+        "title": "No human in the loop",
+        "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by any conventional definition, as tuition typically runs between $40,000 and $75,000 annually. You arrive at your local \"campus\" in the morning, sit down with your laptop, and open up Timeback, a software platform that will supposedly \"2x\" your le...",
+        "publishedAt": "2026-12-24T04:43:56+05:30",
+        "points": null,
+        "relevanceScore": 35
       }
     ]
   },
   {
     "key": "2026-12-23",
     "label": "Wed, Dec 23",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:dBz4wBl6lGc",
@@ -1018,7 +1102,7 @@
   {
     "key": "2026-12-22",
     "label": "Tue, Dec 22",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:37n60kgA6U4",
@@ -1265,7 +1349,7 @@
   {
     "key": "2026-12-21",
     "label": "Mon, Dec 21",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-7455275036843088156",
@@ -1512,7 +1596,7 @@
   {
     "key": "2026-12-20",
     "label": "Sun, Dec 20",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:D80KFhH3tUw",
@@ -1627,7 +1711,7 @@
   {
     "key": "2026-12-19",
     "label": "Sat, Dec 19",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -1778,7 +1862,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -2025,7 +2109,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -2272,7 +2356,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -2519,7 +2603,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -2766,7 +2850,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -3013,7 +3097,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -3116,7 +3200,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -3279,7 +3363,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -3526,7 +3610,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -3773,7 +3857,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -4020,7 +4104,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -4267,7 +4351,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -4514,7 +4598,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -4641,7 +4725,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -4852,7 +4936,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -5099,7 +5183,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -5346,7 +5430,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -5533,7 +5617,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -5780,7 +5864,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -6027,7 +6111,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -6274,7 +6358,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -6425,7 +6509,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -6504,7 +6588,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -6523,7 +6607,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -6638,7 +6722,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -6705,7 +6789,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -6724,7 +6808,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -6743,7 +6827,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -6822,7 +6906,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -6973,7 +7057,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -7124,7 +7208,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -7227,7 +7311,7 @@
   {
     "key": "2026-11-16",
     "label": "Mon, Nov 16",
-    "updatedAt": "2026-12-30T13:14:02.682504+05:30",
+    "updatedAt": "2026-12-30T21:24:20.496777+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/openrouter",
