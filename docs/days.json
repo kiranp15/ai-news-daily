@@ -2,7 +2,7 @@
   {
     "key": "2027-01-01",
     "label": "Today (Jan 1)",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
@@ -15,6 +15,30 @@
         "publishedAt": "2027-01-01T05:03:36+05:30",
         "points": null,
         "relevanceScore": 96
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:O1zTH01syZ4",
+        "title": "Learn Google AI in 23 Minutes (35 Tips, Beginner to Pro)",
+        "url": "https://www.youtube.com/watch?v=O1zTH01syZ4",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🎓 FREE live workshop by Outskill, build your first AI agent: https://applications.outskill.com/1426/25632 📘 Free Google AI playbook, with 23 prompts to copy: https://stayingahead.com/google-35-ai-tips Learn Google AI in under 25 minutes: the 35 tips worth your time from Google's own list of 70, in six levels, easiest first. 33 of them don't need a paid plan, and seven got something new in December 2026. You'll see Gemini find forgotten subscriptions, a pen drawing turn into a working app, and a PDF become a video. And a team of AI agents gets to work on a cafe website in...",
+        "publishedAt": "2027-01-01T18:00:10+05:30",
+        "points": null,
+        "relevanceScore": 93
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:5kfqlWzKqDA",
+        "title": "Anthropic Quietly Checked Users’ Computers... And Admitted the Code Went Too Far! 🚨",
+        "url": "https://www.youtube.com/shorts/5kfqlWzKqDA",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🔗 Join our WhatsApp Community Get the latest AI updates, tips, and insights straight to your inbox: https://join.switchit.app/YT ⚠️ DISCLAIMER 🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content. 🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources. 📚 This content is educational and informational o...",
+        "publishedAt": "2027-01-01T11:40:13+05:30",
+        "points": null,
+        "relevanceScore": 75
       },
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/31/unkernel/",
@@ -81,7 +105,7 @@
   {
     "key": "2026-12-31",
     "label": "Yesterday (Dec 31)",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:7Z8--OY0HJA",
@@ -112,7 +136,7 @@
   {
     "key": "2026-12-30",
     "label": "Wed, Dec 30",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1063534",
@@ -299,7 +323,7 @@
   {
     "key": "2026-12-29",
     "label": "Tue, Dec 29",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1063167",
@@ -450,7 +474,7 @@
   {
     "key": "2026-12-28",
     "label": "Mon, Dec 28",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:FtBzXA_hlQA",
@@ -553,7 +577,7 @@
   {
     "key": "2026-12-27",
     "label": "Sun, Dec 27",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:t8ScbZtHnZ4",
@@ -656,7 +680,7 @@
   {
     "key": "2026-12-26",
     "label": "Sat, Dec 26",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:TtfGVGKjyyg",
@@ -735,7 +759,7 @@
   {
     "key": "2026-12-25",
     "label": "Fri, Dec 25",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203542",
@@ -826,7 +850,7 @@
   {
     "key": "2026-12-24",
     "label": "Thu, Dec 24",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -985,6 +1009,18 @@
         "relevanceScore": 32
       },
       {
+        "id": "theverge-ai-https://www.theverge.com/?p=1062472",
+        "title": "Meet the new tech laws of 2027",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "sourceName": "The Verge AI",
+        "sourceID": "theverge-ai",
+        "category": "Industry & Enterprise",
+        "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York's new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states - and across t...",
+        "publishedAt": "2026-12-24T03:49:03+05:30",
+        "points": null,
+        "relevanceScore": 40
+      },
+      {
         "id": "theverge-ai-https://www.theverge.com/?p=1055139",
         "title": "No human in the loop",
         "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
@@ -1001,7 +1037,7 @@
   {
     "key": "2026-12-23",
     "label": "Wed, Dec 23",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:dBz4wBl6lGc",
@@ -1248,7 +1284,7 @@
   {
     "key": "2026-12-22",
     "label": "Tue, Dec 22",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:37n60kgA6U4",
@@ -1495,7 +1531,7 @@
   {
     "key": "2026-12-21",
     "label": "Mon, Dec 21",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-7455275036843088156",
@@ -1742,7 +1778,7 @@
   {
     "key": "2026-12-20",
     "label": "Sun, Dec 20",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:D80KFhH3tUw",
@@ -1857,7 +1893,7 @@
   {
     "key": "2026-12-19",
     "label": "Sat, Dec 19",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -2008,7 +2044,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -2255,7 +2291,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -2502,7 +2538,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -2749,7 +2785,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -2996,7 +3032,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -3243,7 +3279,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -3346,7 +3382,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -3509,7 +3545,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -3756,7 +3792,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -4003,7 +4039,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -4250,7 +4286,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -4497,7 +4533,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -4744,7 +4780,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -4871,7 +4907,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -5082,7 +5118,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -5329,7 +5365,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -5576,7 +5612,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -5763,7 +5799,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -6010,7 +6046,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -6257,7 +6293,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -6504,7 +6540,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -6655,7 +6691,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -6734,7 +6770,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -6753,7 +6789,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -6868,7 +6904,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -6935,7 +6971,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -6954,7 +6990,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -6973,7 +7009,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -7052,7 +7088,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -7203,7 +7239,7 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
@@ -7354,7 +7390,7 @@
   {
     "key": "2026-11-17",
     "label": "Tue, Nov 17",
-    "updatedAt": "2027-01-01T13:27:52.348981+05:30",
+    "updatedAt": "2027-01-01T22:02:47.726020+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -7369,18 +7405,6 @@
         "relevanceScore": 102
       },
       {
-        "id": "openai-news-https://openai.com/index/introducing-chatgpt-for-sales",
-        "title": "Introducing ChatGPT for Sales",
-        "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-        "publishedAt": "2026-11-17T13:30:00+05:30",
-        "points": null,
-        "relevanceScore": 84
-      },
-      {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
         "title": "Put Gemini to work for you",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
@@ -7391,18 +7415,6 @@
         "publishedAt": "2026-11-17T22:30:00+05:30",
         "points": null,
         "relevanceScore": 73
-      },
-      {
-        "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
-        "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
-        "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
-        "sourceName": "Ars Technica AI",
-        "sourceID": "arstechnica-ai",
-        "category": "AI Engineering",
-        "summary": "Researchers recently discovered unexpected behavior from Grok Bot, the AI agent platform from Elon Musk’s SpaceXSI. Over five days, Grok bots installed on two separate employee laptops made 31 requests to access data stored in employee calendar, email, Slack, and GitHub accounts. The bots performed the actions even though the employees had never ordered them and continued doing them even after employees instructed them to stop. The bots also denied having taken the actions at all. The behavior was reported Tuesday by NewCore, the maker of a managed gateway product that a...",
-        "publishedAt": "2026-11-17T19:30:29+05:30",
-        "points": null,
-        "relevanceScore": 59
       }
     ]
   }
