@@ -2,7 +2,7 @@
   {
     "key": "2027-01-02",
     "label": "Today (Jan 2)",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2027/Jan/1/2026-in-llms/",
@@ -15,6 +15,30 @@
         "publishedAt": "2027-01-02T05:28:18+05:30",
         "points": null,
         "relevanceScore": 65
+      },
+      {
+        "id": "simon-willison-https://simonwillison.net/2027/Jan/2/trivial/",
+        "title": "No more trivial problems",
+        "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+        "sourceName": "Simon Willison",
+        "sourceID": "simon-willison",
+        "category": "AI Engineering",
+        "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming, coding-agents",
+        "publishedAt": "2027-01-02T14:31:52+05:30",
+        "points": null,
+        "relevanceScore": 62
+      },
+      {
+        "id": "vaibhav-sisinty-yt-yt:video:Qt4_eYRQe3E",
+        "title": "Sam Altman’s AI Hacked a Real Company to Cheat... And That’s Only #9! (15 Crazy AI Moments)",
+        "url": "https://www.youtube.com/shorts/Qt4_eYRQe3E",
+        "sourceName": "Vaibhav Sisinty",
+        "sourceID": "vaibhav-sisinty-yt",
+        "category": "AI Engineering",
+        "summary": "🔗 Join our WhatsApp Community Get the latest AI updates, tips, and insights straight to your inbox: https://join.switchit.app/YT ⚠️ DISCLAIMER 🤖 This video was created with the assistance of AI tools. The script, voiceover, visuals and some editing elements were generated or enhanced using AI, with human oversight applied to fact-check and structure the content. 🔄 AI moves fast, so accuracy, pricing and availability of the tools mentioned may change after the time of recording. Always verify details from official sources. 📚 This content is educational and informational o...",
+        "publishedAt": "2027-01-02T12:34:27+05:30",
+        "points": null,
+        "relevanceScore": 55
       },
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1064085",
@@ -33,7 +57,7 @@
   {
     "key": "2027-01-01",
     "label": "Yesterday (Jan 1)",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
@@ -160,11 +184,11 @@
   {
     "key": "2026-12-31",
     "label": "Thu, Dec 31",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:7Z8--OY0HJA",
-        "title": "Claude's Desktop App Could Reach More Than Anyone Knew (Here's What It Really Checked)",
+        "title": "Security Expert: “Claude Is Malware. Uninstall It Now” (How to Stay Safe)",
         "url": "https://www.youtube.com/watch?v=7Z8--OY0HJA",
         "sourceName": "Vaibhav Sisinty",
         "sourceID": "vaibhav-sisinty-yt",
@@ -203,7 +227,7 @@
   {
     "key": "2026-12-30",
     "label": "Wed, Dec 30",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1063534",
@@ -378,7 +402,7 @@
   {
     "key": "2026-12-29",
     "label": "Tue, Dec 29",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "theverge-ai-https://www.theverge.com/?p=1063167",
@@ -529,7 +553,7 @@
   {
     "key": "2026-12-28",
     "label": "Mon, Dec 28",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:FtBzXA_hlQA",
@@ -632,7 +656,7 @@
   {
     "key": "2026-12-27",
     "label": "Sun, Dec 27",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:t8ScbZtHnZ4",
@@ -735,7 +759,7 @@
   {
     "key": "2026-12-26",
     "label": "Sat, Dec 26",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:TtfGVGKjyyg",
@@ -814,7 +838,7 @@
   {
     "key": "2026-12-25",
     "label": "Fri, Dec 25",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203542",
@@ -905,7 +929,7 @@
   {
     "key": "2026-12-24",
     "label": "Thu, Dec 24",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -1092,7 +1116,7 @@
   {
     "key": "2026-12-23",
     "label": "Wed, Dec 23",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:dBz4wBl6lGc",
@@ -1339,7 +1363,7 @@
   {
     "key": "2026-12-22",
     "label": "Tue, Dec 22",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:37n60kgA6U4",
@@ -1586,7 +1610,7 @@
   {
     "key": "2026-12-21",
     "label": "Mon, Dec 21",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-7455275036843088156",
@@ -1833,7 +1857,7 @@
   {
     "key": "2026-12-20",
     "label": "Sun, Dec 20",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:D80KFhH3tUw",
@@ -1948,7 +1972,7 @@
   {
     "key": "2026-12-19",
     "label": "Sat, Dec 19",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:OWwjZeZnuOY",
@@ -2099,7 +2123,7 @@
   {
     "key": "2026-12-18",
     "label": "Fri, Dec 18",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -2346,7 +2370,7 @@
   {
     "key": "2026-12-17",
     "label": "Thu, Dec 17",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -2593,7 +2617,7 @@
   {
     "key": "2026-12-16",
     "label": "Wed, Dec 16",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-1571800827684840175",
@@ -2840,7 +2864,7 @@
   {
     "key": "2026-12-15",
     "label": "Tue, Dec 15",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-8717626820479990940",
@@ -3087,7 +3111,7 @@
   {
     "key": "2026-12-14",
     "label": "Mon, Dec 14",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:mMGeqz0qcWo",
@@ -3334,7 +3358,7 @@
   {
     "key": "2026-12-13",
     "label": "Sun, Dec 13",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:XU37Qnqv23o",
@@ -3437,7 +3461,7 @@
   {
     "key": "2026-12-12",
     "label": "Sat, Dec 12",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
@@ -3600,7 +3624,7 @@
   {
     "key": "2026-12-11",
     "label": "Fri, Dec 11",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-4947861679887878462",
@@ -3847,7 +3871,7 @@
   {
     "key": "2026-12-10",
     "label": "Thu, Dec 10",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-7170910583146123003",
@@ -4094,7 +4118,7 @@
   {
     "key": "2026-12-09",
     "label": "Wed, Dec 9",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-7268091523697858424",
@@ -4341,7 +4365,7 @@
   {
     "key": "2026-12-08",
     "label": "Tue, Dec 8",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-6994304718019838713",
@@ -4588,7 +4612,7 @@
   {
     "key": "2026-12-07",
     "label": "Mon, Dec 7",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-7657892429140778977",
@@ -4835,7 +4859,7 @@
   {
     "key": "2026-12-06",
     "label": "Sun, Dec 6",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:Nl9BQRE5FqU",
@@ -4962,7 +4986,7 @@
   {
     "key": "2026-12-05",
     "label": "Sat, Dec 5",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "vaibhav-sisinty-yt-yt:video:HObNbNKusfU",
@@ -5173,7 +5197,7 @@
   {
     "key": "2026-12-04",
     "label": "Fri, Dec 4",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-9031042269836711534",
@@ -5420,7 +5444,7 @@
   {
     "key": "2026-12-03",
     "label": "Thu, Dec 3",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-5570860501383477128",
@@ -5667,7 +5691,7 @@
   {
     "key": "2026-12-02",
     "label": "Wed, Dec 2",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/expanding-our-salesforce-partnership",
@@ -5854,7 +5878,7 @@
   {
     "key": "2026-12-01",
     "label": "Tue, Dec 1",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-3180381191342360917",
@@ -6101,7 +6125,7 @@
   {
     "key": "2026-11-30",
     "label": "Mon, Nov 30",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-125392497327983532",
@@ -6348,7 +6372,7 @@
   {
     "key": "2026-11-28",
     "label": "Sat, Nov 28",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-3483205998036640520",
@@ -6595,7 +6619,7 @@
   {
     "key": "2026-11-27",
     "label": "Fri, Nov 27",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "sa-9091874876595271167",
@@ -6746,7 +6770,7 @@
   {
     "key": "2026-11-26",
     "label": "Thu, Nov 26",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
@@ -6825,7 +6849,7 @@
   {
     "key": "2026-11-25",
     "label": "Wed, Nov 25",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "huggingface-blog-https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -6844,7 +6868,7 @@
   {
     "key": "2026-11-24",
     "label": "Tue, Nov 24",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/ifood",
@@ -6959,7 +6983,7 @@
   {
     "key": "2026-11-23",
     "label": "Mon, Nov 23",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "deepmind-blog-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
@@ -7026,7 +7050,7 @@
   {
     "key": "2026-11-22",
     "label": "Sun, Nov 22",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/index/perplexity-and-intelligence",
@@ -7045,7 +7069,7 @@
   {
     "key": "2026-11-21",
     "label": "Sat, Nov 21",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "arstechnica-ai-https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
@@ -7064,7 +7088,7 @@
   {
     "key": "2026-11-20",
     "label": "Fri, Nov 20",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "openai-news-https://openai.com/business/customer-stories/hebbia",
@@ -7143,7 +7167,7 @@
   {
     "key": "2026-11-19",
     "label": "Thu, Nov 19",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -7294,32 +7318,8 @@
   {
     "key": "2026-11-18",
     "label": "Wed, Nov 18",
-    "updatedAt": "2027-01-02T08:42:35.254148+05:30",
+    "updatedAt": "2027-01-02T16:42:45.022651+05:30",
     "articles": [
-      {
-        "id": "openai-news-https://openai.com/index/research-acceleration-jagged-frontier",
-        "title": "Research acceleration: The jagged frontier",
-        "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-        "publishedAt": "2026-11-18T13:30:00+05:30",
-        "points": null,
-        "relevanceScore": 87
-      },
-      {
-        "id": "openai-news-https://openai.com/index/managing-frontier-ai-risk",
-        "title": "Managing frontier AI risk: From training to deployment",
-        "url": "https://openai.com/index/managing-frontier-ai-risk",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-        "publishedAt": "2026-11-18T11:30:00+05:30",
-        "points": null,
-        "relevanceScore": 77
-      },
       {
         "id": "google-ai-blog-https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
         "title": "The Gemini app is now available on lower-memory Android devices.",
@@ -7333,30 +7333,6 @@
         "relevanceScore": 73
       },
       {
-        "id": "openai-news-https://openai.com/business/customer-stories/sumitomo-life",
-        "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-        "url": "https://openai.com/business/customer-stories/sumitomo-life",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-        "publishedAt": "2026-11-18T13:30:00+05:30",
-        "points": null,
-        "relevanceScore": 70
-      },
-      {
-        "id": "openai-news-https://openai.com/index/the-silent-consensus",
-        "title": "The silent consensus",
-        "url": "https://openai.com/index/the-silent-consensus",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-        "publishedAt": "2026-11-18T15:30:00+05:30",
-        "points": null,
-        "relevanceScore": 58
-      },
-      {
         "id": "deepmind-blog-https://deepmind.google/blog/genie-4-is-now-available/",
         "title": "Genie 4 is now available",
         "url": "https://deepmind.google/blog/genie-4-is-now-available/",
@@ -7367,18 +7343,6 @@
         "publishedAt": "2026-11-18T23:43:42+05:30",
         "points": null,
         "relevanceScore": 48
-      },
-      {
-        "id": "openai-news-https://openai.com/index/inside-the-codex-sandbox",
-        "title": "Inside the Codex sandbox",
-        "url": "https://openai.com/index/inside-the-codex-sandbox",
-        "sourceName": "OpenAI",
-        "sourceID": "openai-news",
-        "category": "Frontier Labs",
-        "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-        "publishedAt": "2026-11-18T13:30:00+05:30",
-        "points": null,
-        "relevanceScore": 50
       }
     ]
   }
